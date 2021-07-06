@@ -1,0 +1,83 @@
+The following command displays all branches in your configured remotes:
+
+-----
+ $ git branch -r
+-----
+
+The following command displays only upstream branch names. It displays a shorter list, which reduces scrolling.
+
+----
+$ git branch -r | grep upstream | cut -d"/" -f2
+----
+
+Example of tidied output:
+
+----
+$ git branch -r | grep upstream | cut -d"/" -f2
+1.2
+2.0
+add-assemblies
+add-images
+add-tower-source
+analytics
+ansible-tower-source
+auto-approve
+editing-portfolios
+getting-started
+install-migrate
+migration-title
+new-attributes
+new-onboarding
+remove-procedure
+surveys
+update-add-products
+update-approval-workflow
+update-edit-portfolios
+----
+
+Example of git branch -r output:
+
+----
+$ git branch -r
+  origin/HEAD -> origin/master
+  origin/add-assemblies
+  origin/add-images
+  origin/add-tower-source
+  origin/analytics
+  origin/ansible-tower-source
+  origin/auto-approve
+  origin/editing-portfolios
+  origin/getting-started
+  origin/install-migrate
+  origin/master
+  origin/migration-title
+  origin/new-attributes
+  origin/new-onboarding
+  origin/remove-procedure
+  origin/samccann-play-number
+  origin/surveys
+  origin/update-add-products
+  origin/update-approval-workflow
+  origin/update-edit-portfolios
+  upstream/1.2
+  upstream/2.0
+  upstream/add-assemblies
+  upstream/add-images
+  upstream/add-tower-source
+  upstream/analytics
+  upstream/ansible-tower-source
+  upstream/auto-approve
+  upstream/editing-portfolios
+  upstream/getting-started
+  upstream/install-migrate
+  upstream/master
+  upstream/migration-title
+  upstream/new-attributes
+  upstream/new-onboarding
+  upstream/remove-procedure
+  upstream/surveys
+  upstream/update-add-products
+  upstream/update-approval-workflow
+  upstream/update-edit-portfolios
+----
+
