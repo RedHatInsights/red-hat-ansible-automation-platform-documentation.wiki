@@ -1,0 +1,4 @@
+* Checkout your local branch
+* View the commit log and decide how many commits you want to squash. 
+* If you created your local branch from master, you can view the commit history since you created the branch with git log master.. or git log --oneline master..
+* Run the following command to squash the <n> most recent commits: git rebase -i HEAD~<n>
