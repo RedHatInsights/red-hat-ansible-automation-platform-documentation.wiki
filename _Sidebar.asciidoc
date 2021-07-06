@@ -1,0 +1,17 @@
+### About this repository
+* Repository directory structure
+* Repository branch structure
+
+### Workflow
+* Contributing to the repository
+* Forking workflow
+* Keep your repository up to date
+* Sync your feature branches with upstream
+* Reviewing pull requests
+* Squashing commits
+
+### Git resources
+* git cherry-pick
+* List open pull requests
+* Fetch pull requests 
+* List remote branches
