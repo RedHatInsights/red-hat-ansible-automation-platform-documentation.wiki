@@ -1,6 +1,4 @@
-# Sync your local feature branches with upstream branches 
-
-As you work on your local feature branch, it is important to fetch new commits from the upstream branches.
+As you work on your local feature branch, it is important to incorporate new commits from the upstream branches.
 If you created your local feature branch by branching from master, you must rebase upstream changes to master with your local branch.
 If you created your local feature branch by branching from a release branch, you must rebase upstream changes to the release branch with your local branch
 
