@@ -11,19 +11,19 @@
 
   git rebase upstream/<tracked-branch>
 
-. Push your changes to your forked repo
+. Push your local branch to your forked repo.
 
   git push origin <tracked-branch>
 
 ## Example 
 
-The following code displays the output for a successful sync.
+The following code displays the output for a successful sync. The `git log` commands show the commits in the local branch before and after you   incorporate the new upstream commits.
 
 ----
 $ git checkout master
 Switched to branch 'master'
 
-$ git log -n 3
+$ git log --oneline -n 3
 58ac8c9 (HEAD -> master, origin/master, origin/HEAD) Merge pull request #102 from cbudz/master
 07bf6d6 fix hub doc
 f2b145b README: Link to mod-docs guide build
@@ -41,7 +41,7 @@ $ git rebase upstream/master
 First, rewinding head to replay your work on top of it...
 Fast-forwarded master to upstream/master.
 
-$ git log -n 5
+$ git log --oneline -n 5
 1d5b458 (HEAD -> master, upstream/master) Merge pull request #106 from cbudz/master
 b4c8087 fix catalog doc
 58ac8c9 (origin/master, origin/HEAD) Merge pull request #102 from cbudz/master
