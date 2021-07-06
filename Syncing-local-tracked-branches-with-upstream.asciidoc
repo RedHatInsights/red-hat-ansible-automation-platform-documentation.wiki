@@ -1,0 +1,55 @@
+
+. Navigate to the branch that you want to sync with upstream.
+
+  git checkout <tracked-branch>
+
+. Fetch all commits from upstream.
+
+  git fetch upstream
+
+. Incorporate the commits from upstream into your local branch.
+
+  git rebase upstream/<tracked-branch>
+
+. Push your changes to your forked repo
+
+  git push origin <tracked-branch>
+
+## Example 
+
+The following code displays the output for a successful sync.
+
+----
+$ git checkout master
+Switched to branch 'master'
+
+$ git log -n 3
+58ac8c9 (HEAD -> master, origin/master, origin/HEAD) Merge pull request #102 from cbudz/master
+07bf6d6 fix hub doc
+f2b145b README: Link to mod-docs guide build
+
+$ git fetch upstream
+remote: Enumerating objects: 21, done.
+remote: Counting objects: 100% (21/21), done.
+remote: Compressing objects: 100% (13/13), done.
+remote: Total 21 (delta 10), reused 15 (delta 8), pack-reused 0
+Unpacking objects: 100% (21/21), done.
+From github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation
+   dc1ec45..1de4d04  1.2        -> upstream/1.2
+
+$ git rebase upstream/master
+First, rewinding head to replay your work on top of it...
+Fast-forwarded master to upstream/master.
+
+$ git log -n 5
+1d5b458 (HEAD -> master, upstream/master) Merge pull request #106 from cbudz/master
+b4c8087 fix catalog doc
+58ac8c9 (origin/master, origin/HEAD) Merge pull request #102 from cbudz/master
+07bf6d6 fix hub doc
+f2b145b README: Link to mod-docs guide build
+
+$ git push origin master
+Total 0 (delta 0), reused 0 (delta 0)
+cTo github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git
+   58ac8c9..1d5b458  master -> master
+----

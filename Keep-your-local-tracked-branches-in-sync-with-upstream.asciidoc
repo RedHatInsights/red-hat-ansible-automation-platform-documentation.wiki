@@ -1,3 +1,0 @@
-* Fetch all commits from upstream to your local repo.
-* Rebase your branches
-* Push your changes to your forked repo
