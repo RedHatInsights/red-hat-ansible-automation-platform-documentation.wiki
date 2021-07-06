@@ -1,0 +1,6 @@
+View a list of pull requests
+You can view the pull requests for the repo on GitHub, or fetch a list locally with a script.
+Fetch a pull request from upstream and save it as a local branch
+Build the local branch
+
+Add review comments in the pull request on the GitHub UI.
