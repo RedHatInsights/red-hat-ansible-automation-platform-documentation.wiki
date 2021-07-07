@@ -2,13 +2,15 @@ Use `git rebase -i` to squash several commits into one new commit.
 
 . Navigate to the local branch that contains the commits you want to squash.
 
-  $ git checkout <local-branch>
+  $ git checkout <local_branch>
 
-. View the commit log. The `--oneline` option displays one commit per line. 
+. Run `git log` to view the commit log. You can  
 
-  $ git log [--oneline] -n 20
+  $ git log [--oneline] [-n <num_commits_to_view>] [<root_branch>..]
 
-  * If you created your local branch from master, you can view the commit history since you created the branch:
+  * The `--oneline` option displays one commit per line.
+  * The `-n <num_commits_to_view>` option displays the 20 most recent commits.
+  * Use the `<root_branch>..` option to display only the commits you made since you created the branch:
 
   $ git log [--oneline] master..
 
@@ -26,18 +28,19 @@ Use `git rebase -i` to squash several commits into one new commit.
 
 The rebase process has three stages.
 
-. The `~/repos/red-hat-ansible-automation-platform-documentation/.git/rebase-merge/git-rebase-todo` file opens. This lists the commits that your rebase command specified, starting with the oldest commit and finishing with the newest.
-  * Make sure that you want to squash these commits. If you made a mistake in the rebase command, just quit the file without editing it.
+. The `/red-hat-ansible-automation-platform-documentation/.git/rebase-merge/git-rebase-todo` file opens. It lists the commits that your rebase command specified, starting with the oldest commit and finishing with the newest.
+  * Make sure that you want to squash these commits. If you made a mistake in the rebase command, cancel the rebase by quitting the file without editing it.
   * Change `pick` to `reword` in the first line (representing the oldest commit)
   * Change the rest of the instances of `pick` to `squash`.
-  * Save and quit.
+  * Save and quit the file.
 
-. The `~/repos/red-hat-ansible-automation-platform-documentation/.git/COMMIT_EDITMSG` file opens. This file contains the message for the commit that you labelled with `reword` in the previous step.
+. The `/red-hat-ansible-automation-platform-documentation/.git/COMMIT_EDITMSG` file opens. It contains the message for the commit that you labelled with `reword` in the previous step.
   * Change the commit message to the message you would like to appear in the final squashed commit.
   * Save and quit the file.
 
-. The `~/repos/red-hat-ansible-automation-platform-documentation/.git/COMMIT_EDITMSG` file opens.
+. The `/red-hat-ansible-automation-platform-documentation/.git/COMMIT_EDITMSG` file opens.
   This file contains the reworded message for the oldest commit, and the unchanged messages for the newer commits in the previous step.
-  * Comment out the commit message to the message you would like to appear in the final squashed commit.
+  * The first message in the list is for the final squashed commit 
+  * Add a `#` character at the beginning of the lines containing the other messages.
   * Save and quit the file.
 
