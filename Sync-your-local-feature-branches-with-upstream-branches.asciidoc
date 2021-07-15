@@ -1,9 +1,0 @@
-As you work on your local feature branch, it is important to incorporate new commits from the upstream branches.
-If you created your local feature branch by branching from master, you must rebase upstream changes to master with your local branch.
-If you created your local feature branch by branching from a release branch, you must rebase upstream changes to the release branch with your local branch
-
-* Checkout your local feature branch: git checkout <local-branch>
-* Run git status to check whether you have uncommitted changes; run git commit to save them.
-* Run git fetch upstream to fetch the current upstream repo.
-* Rebase upstream changes with your local feature branch: git rebase upstream/master or git rebase upstream/1.2
-* Push the changes to to your forked repo.
