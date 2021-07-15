@@ -10,7 +10,7 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your local repository up to date]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Updating-the-repository[Updating the repository]
 * Squashing commits
-* Creating a pull request to the main branch
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Creating-a-pull-request[Creating a pull request]
 * Backporting commits to a release branch
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
 * Forking workflow
