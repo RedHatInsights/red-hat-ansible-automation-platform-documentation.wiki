@@ -1,5 +1,4 @@
-Welcome to the red-hat-ansible-automation-platform-documentation wiki!
-# Red Hat Ansible Automation Platform Documentation
+Welcome to the Red Hat Ansible Automation Platform Documentation wiki!
 
 ## Contributing
 
