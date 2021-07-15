@@ -1,3 +1,6 @@
+= Keeping your repository up to date
+
+== Syncing local tracked branches with upstream
 
 . Navigate to the branch that you want to sync with upstream.
 
