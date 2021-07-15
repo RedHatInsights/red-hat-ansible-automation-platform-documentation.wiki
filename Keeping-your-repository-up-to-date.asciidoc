@@ -18,56 +18,27 @@
 
   git push origin <tracked-branch>
 
-== Sync your local feature branches with upstream branches
-As you work on your local feature branch, it is important to incorporate new commits from the upstream branches. If you created your local feature branch by branching from master, you must rebase upstream changes to master with your local branch. If you created your local feature branch by branching from a release branch, you must rebase upstream changes to the release branch with your local branch
+== Syncing your local feature branches with upstream branches
 
-Checkout your local feature branch: git checkout <local-branch>
+As you work on your local feature branch, it is important to incorporate new commits from the upstream branches. If you created your local feature branch by branching from master, you must rebase upstream changes to master with your local branch. If you created your local feature branch by branching from a release branch, you must rebase upstream changes to the release branch with your local branch.
 
-Run git status to check whether you have uncommitted changes; run git commit to save them.
+. Checkout your local feature branch: 
 
-Run git fetch upstream to fetch the current upstream repo.
+  git checkout <local_branch>
 
-Rebase upstream changes with your local feature branch: git rebase upstream/master or git rebase upstream/1.2
+. Run `git status` to check whether you have uncommitted changes; run `git commit` to save them.
 
-Push the changes to to your forked repo.
+. Run  to fetch the current upstream repo.
+
+  git fetch upstream
+
+. Rebase upstream changes with your local feature branch: 
+
+  git rebase upstream/master or git rebase upstream/1.2
+
+. Push the changes to to your forked repo.
+  
+  git push origin <local_branch>
 
 
 
-## Example 
-
-The following code displays the output for a successful sync. The `git log` commands show the commits in the local branch before and after you   incorporate the new upstream commits.
-
-----
-$ git checkout master
-Switched to branch 'master'
-
-$ git log --oneline -n 3
-58ac8c9 (HEAD -> master, origin/master, origin/HEAD) Merge pull request #102 from cbudz/master
-07bf6d6 fix hub doc
-f2b145b README: Link to mod-docs guide build
-
-$ git fetch upstream
-remote: Enumerating objects: 21, done.
-remote: Counting objects: 100% (21/21), done.
-remote: Compressing objects: 100% (13/13), done.
-remote: Total 21 (delta 10), reused 15 (delta 8), pack-reused 0
-Unpacking objects: 100% (21/21), done.
-From github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation
-   dc1ec45..1de4d04  1.2        -> upstream/1.2
-
-$ git rebase upstream/master
-First, rewinding head to replay your work on top of it...
-Fast-forwarded master to upstream/master.
-
-$ git log --oneline -n 5
-1d5b458 (HEAD -> master, upstream/master) Merge pull request #106 from cbudz/master
-b4c8087 fix catalog doc
-58ac8c9 (origin/master, origin/HEAD) Merge pull request #102 from cbudz/master
-07bf6d6 fix hub doc
-f2b145b README: Link to mod-docs guide build
-
-$ git push origin master
-Total 0 (delta 0), reused 0 (delta 0)
-cTo github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git
-   58ac8c9..1d5b458  master -> master
-----
