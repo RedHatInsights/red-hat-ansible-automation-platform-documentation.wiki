@@ -1,16 +1,26 @@
-### About this repository
-* Repository directory structure
+=== About this repository
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Repository-directory-structure[Repository directory structure]
 * Repository branch structure
 
-### Workflow
-* Contributing to the repository
+=== Contributing to this repository
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository[Before you begin: Setting up your repository]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Documentation-style[Documentation style]
+
+=== Workflow
+* Git hygiene
+* Updating the repository
+  * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Updating-the-repository[Updating the repository]
+  * Squashing commits
+  * Creating a pull request to the main branch
+  * Backporting commits to a release branch
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
 * Forking workflow
 * Keep your repository up to date
 * Sync your feature branches with upstream
 * Reviewing pull requests
-* Squashing commits
 
-### Git resources
+
+=== Git resources
 * git cherry-pick
 * List open pull requests
 * Fetch pull requests 
