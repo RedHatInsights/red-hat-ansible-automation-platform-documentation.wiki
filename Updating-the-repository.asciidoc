@@ -1,0 +1,39 @@
+= Updating the repository
+
+To submit an update:
+
+. Fetch the latest changes.
+
+   -----
+   $ git fetch upstream
+   -----
+
+. Check out a branch from upstream/master
+
+  -----
+  $ git checkout -b <new-branch> upstream/master
+  -----
+
+. Make your edits.
+
+   Add or edit files as needed.
+
+. Stage the changes for each file.
+
+  -----
+  $ git add <file-name>
+  -----
+
+. Commit the changes.
+
+   -----
+   $ git commit -m "<descriptive-commit-message>"
+   -----
+
+. Push the changes to your forked repository.
+
+  -----
+  $ git push origin HEAD
+  -----
+
+. Open a pull request.
