@@ -22,3 +22,5 @@
 * List open pull requests
 * Fetch pull requests 
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/List-remote-branches[List remote branches]
+
+https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Wiki-index[Wiki pages index]
