@@ -12,7 +12,8 @@ See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-docume
 ## Useful links
 
 * https://issues.redhat.com/secure/RapidBoard.jspa?rapidView=9364[JIRA - AAP Docs kanban board]
-* https://docs.google.com/document/d/19c5OL40YUO2BCoA1uA5XTew5BbP8B3K9c4cFtiQcACE/edit#[Red Hat Ansible Automation Platform documentation 2.0-EA]
+* https://docs.google.com/document/d/19c5OL40YUO2BCoA1uA5XTew5BbP8B3K9c4cFtiQcACE/edit#[Product Documentation for Red Hat Ansible Automation Platform 2.0-EA]
+* https://access.redhat.com/documentation/en-us/red_hat_ansible_automation_platform/1.2/[Product Documentation for Red Hat Ansible Automation Platform 1.2]
 
 
 ## Contacts
