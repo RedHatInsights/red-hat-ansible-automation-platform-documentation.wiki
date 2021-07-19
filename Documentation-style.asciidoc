@@ -12,4 +12,6 @@ Red Hat Ansible Automation Platform documentation is written in Asciidoc. See li
 
 == Red Hat product documentation style conventions
 
-The Red Hat Customer Content Services team uses the link:https://redhat-documentation.github.io/supplementary-style-guide/[Red Hat supplementary style guide for product documentation] and The IBM Style Guide as its primary sources for technical writing conventions and style guidelines. Refer first to the Red Hat supplementary style guide for product documentation for style guidance and conventions. If a topic is not included there, it means we follow the convention as established in the IBM Style Guide. 
+The Red Hat Customer Content Services team uses the link:https://redhat-documentation.github.io/supplementary-style-guide/[Red Hat supplementary style guide for product documentation] and The link:https://source.redhat.com/groups/public/ccs/ccs_folder/ibm_style_guide/[IBM Style Guide] as its primary sources for technical writing conventions and style guidelines. 
+
+Refer first to the Red Hat supplementary style guide for product documentation for style guidance and conventions. If a topic is not included there, it means we follow the convention as established in the IBM Style Guide. 
