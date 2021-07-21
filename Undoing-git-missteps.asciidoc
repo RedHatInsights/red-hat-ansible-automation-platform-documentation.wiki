@@ -1,0 +1,11 @@
+Git does not have an explicit undo command. You must use different strategies to undo different changes.
+
+Commits are snapshots of the repository's state at specific times in a project's history. When you undo changes in git, you generally return to an earlier commit, while saving the changes you made so you can deploy the changes somewhere else.
+
+You can’t undo some of these undos. If you undo changes in the wrong way, you may lose some work. This is why it's useful to save the changes that you want to undo, so you can fetch them if necessary. 
+
+
+Scenario 
+
+
+
