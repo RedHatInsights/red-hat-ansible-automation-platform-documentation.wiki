@@ -12,5 +12,10 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository[Setting up your repository]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Squash-multiple-commits-into-one-new-commit[Squash multiple commits into one new commit]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Updating-the-repository[Updating the repository]
+
+
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Undoing-git-missteps[Undoing git missteps]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Undo-uncommitted-changes-in-the-wrong-branch[Undo uncommitted changes in the wrong branch]
+
+
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Wiki-index[Wiki pages index](this page)
