@@ -5,7 +5,30 @@ Commits are snapshots of the repository's state at specific times in a project's
 You can’t undo some of these undos. If you undo changes in the wrong way, you may lose some work. This is why it's useful to save the changes that you want to undo, so you can fetch them if necessary. 
 
 
-Scenario 
+## Scenarios
+
+Each scenario in this article contains a link to a worked undo example.
+
+### You made changes in `wrong-branch` instead of your `new_feature` branch, but you haven't committed them.
+
+. in <wrong-branch>, store the changes in a stack:
+
+  git stash
+
+  This command removes the changes from `wrong-branch`. To verify, execute `git status`.
+
+. Checkout the feature branch where you want to move the changes:
+
+  git checkout <new-feature>
+
+. In <new-feature>, extract the stashed changes from the stack onto the correct branch:
+
+  git stash pop
+
+
+
+See Uncommitted changes in master for an example.
+
 
 
 
