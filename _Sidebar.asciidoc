@@ -9,7 +9,7 @@
 === Workflow
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your local repository up to date]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Updating-the-repository[Updating the repository]
-* Squashing commits
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Squash-multiple-commits-into-one-new-commit[Squashing commits]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Creating-a-pull-request[Creating a pull request]
 * Backporting commits to a release branch
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
