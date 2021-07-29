@@ -5,7 +5,7 @@ Welcome to the Red Hat Ansible Automation Platform Documentation wiki!
 
 ## Contributing
 
-We welcome contributions to the Red Hat Ansible Automation Platform documentation. You can either link:https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/issues[open an issue] for discussion, or submit an update. 
+We welcome contributions to the Red Hat Ansible Automation Platform documentation. You can either link:https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/issues[open an issue] in this repository for discussion, or submit an update. You can also raise a Jira ticket at https://issues.redhat.com[issues.redhat.com], selecting the AAP project and the https://issues.redhat.com/issues/?jql=project%20%3D%20AAP%20AND%20component%20%3D%20Docs[Docs component]. 
 
 See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Contributing-to-this-repository[Contributing to this repository] for guidelines.
 
