@@ -25,3 +25,4 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Undoing-git-missteps[Undoing git missteps]
 
 ==== https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Wiki-index[Wiki pages index]
+==== https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Git-glossary[Git glossary]
