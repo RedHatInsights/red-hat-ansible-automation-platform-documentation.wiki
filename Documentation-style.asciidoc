@@ -8,7 +8,7 @@ The documentation follows a link:https://redhat-documentation.github.io/modular-
 
 == Red Hat Documentation Asciidoc Mark-up Conventions
 
-Red Hat Ansible Automation Platform documentation is written in Asciidoc. See link:https://redhat-documentation.github.io/asciidoc-markup-conventions/[Red Hat Documentation Asciidoc Mark-up Conventions] to learn more about implementing Asciidoc in your writing.
+Red Hat Ansible Automation Platform documentation is written in Asciidoc. To learn more about using Asciidoc in Red Hat documentation, see link:https://redhat-documentation.github.io/asciidoc-markup-conventions/[Red Hat Documentation Asciidoc Mark-up Conventions].
 
 == Red Hat product documentation style conventions
 
