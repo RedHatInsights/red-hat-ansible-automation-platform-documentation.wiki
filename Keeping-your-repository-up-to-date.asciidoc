@@ -1,16 +1,18 @@
 = Keeping your repository up to date
 
-== Syncing local tracked branches with upstream
+When you are working with a team on a repository, it is important to keep your work in sync with the upstream repository. 
+
+== Rebasing local tracked branches with upstream branches
 
 . Navigate to the branch that you want to sync with upstream.
 
-  git checkout <tracked-branch>
+  git checkout <tracked_branch>
 
 . Fetch all commits from upstream.
 
   git fetch upstream
 
-. Incorporate the commits from upstream into your local branch.
+. Run `git rebase` to incorporate the commits from upstream/<tracked_branch> into your local branch. Do not use `git pull`, as it adds extra commits. 
 
   git rebase upstream/<tracked-branch>
 
@@ -18,27 +20,57 @@
 
   git push origin <tracked-branch>
 
-== Syncing your local feature branches with upstream branches
+== Rebasing a topic branch with its upstream parent branch
 
-As you work on your local feature branch, it is important to incorporate new commits from the upstream branches. If you created your local feature branch by branching from master, you must rebase upstream changes to master with your local branch. If you created your local feature branch by branching from a release branch, you must rebase upstream changes to the release branch with your local branch.
+As you work on your topic branch, it is important to incorporate new commits from the upstream parent branch. 
 
-. Checkout your local feature branch: 
+**Before you begin:**
 
-  git checkout <local_branch>
+* Run `git status` to check whether you have uncommitted changes on the topic branch; run `git commit` to save them.
+* Optional steps:
+** To get an idea of how much work the rebase will entail, run `git log --oneline -n 5 <topic_branch>` and `git log --oneline -n 5 <upstream/parent_branch>`, or view the parent branch on GitHub. If your topic branch and new parent branch commits both involve changes to the same files, you may need to resolve a conflict.  
+** Back up your topic branch by pushing it to your forked repo. This is useful if you have trouble resolving a snarly conflict.
 
-. Run `git status` to check whether you have uncommitted changes; run `git commit` to save them.
+**Identify the parent branch**
 
-. Run  to fetch the current upstream repo.
+* If you created your topic branch by branching from master, rebase upstream changes to master with your topic branch. 
+* If you created your topic branch by branching from a release branch, rebase upstream changes to the release branch with your topic branch.
+* If you created your topic branch by branching from an upstream feature branch, you must rebase upstream changes to the upstream feature branch with your topic branch.
+
+**Rebase commits from the parent branch onto the topic branch**
+
+. Checkout your topic branch
+
+  git checkout <topic_branch>
+
+. Retrieve new changes from upstream
 
   git fetch upstream
 
-. Rebase upstream changes with your local feature branch: 
+. Rebase upstream changes with your local branch
 
-  git rebase upstream/master or git rebase upstream/1.2
+  git rebase upstream/<parent_branch>
+
+  * If there are no conflicts, git reports the status of the topic branch after the successful rebase.
+ 
+    $ git rebase upstream/master
+    First, rewinding head to replay your work on top of it...
+    Applying: Update attribute values for operator components
+
+  * If there are conflicts, the message from git includes `CONFLICT`.
+    Refer to Resolving conflicts for details.
+ 
+    $ git rebase upstream/master
+    First, rewinding head to replay your work on top of it...
+    Applying: Update operator planning procedure
+    CONFLICT (content): Merge conflict in downstream/modules/operator-planning.adoc
+    Failed to merge in the changes.
+    Patch failed at 0035 Update operator planning procedure
+
 
 . Push the changes to to your forked repo.
   
-  git push origin <local_branch>
+  git push origin <topic_branch>
 
 
 
