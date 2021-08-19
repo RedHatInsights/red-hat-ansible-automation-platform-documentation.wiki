@@ -1,18 +1,22 @@
-= Updating the repository
+== Updating the repository
 
 To submit an update:
 
-. Fetch the latest changes.
+. Fetch the latest changes from the upstream repository.
 
    $ git fetch upstream
 
-. Check out a branch from upstream/master
+. Check out a new branch from `upstream/master`
 
   $ git checkout -b <new_branch> upstream/master
 
 . Make your edits.
 
-. Stage the changes for each file.
+. View the current status of your local repository.
+
+  $ git status
+
+. Stage the changes for the files that you want to add to a commit.
 
   $ git add <file_name>
 
@@ -20,8 +24,17 @@ To submit an update:
 
    $ git commit -m "<descriptive_commit_message>"
 
-. Push the changes to your forked repository.
+. Push the changes to your forked repository on GitHub. This backs up your local changes. 
 
   $ git push origin HEAD
 
-. Open a pull request. 
+. Create a pull request. A pull request proposes that the changes you made to a branch in your fork be merged into a branch in the upstream repository. 
+
+.. While you were working on your local branch, new changes may have been merged into the upstream parent branch. To incorporate these changes, rebase your local branch against its upstream parent branch:
+
+    $ git fetch upstream
+    $ git rebase upstream/master
+
+    Rebasing incorporates changes from the upstream/master parent branch, while preserving the changes you made to your local branch.
+
+.. In a web browser, navigate to the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/pulls[upstream repository] on GitHub and click **Pull requests**. 
