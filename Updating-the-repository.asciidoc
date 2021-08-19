@@ -6,11 +6,15 @@ To submit an update:
 
    $ git fetch upstream
 
-. Check out a new branch from `upstream/master`
+. Check out a new branch from `upstream/master`. 
 
   $ git checkout -b <new_branch> upstream/master
++
+The `upstream/master` branch is the upstream parent branch of __new_branch__.
 
 . Make your edits.
+
+. To test your changes, build the titles affected by the changes you made. View the built files in a browser. 
 
 . View the current status of your local repository.
 
@@ -20,21 +24,46 @@ To submit an update:
 
   $ git add <file_name>
 
-. Commit the changes.
+. Commit the changes, including a short message summarizing your changes.  
 
    $ git commit -m "<descriptive_commit_message>"
++
+It's useful to include the Jira issue number at the start of the message: when you view the commit history, it is clear which commits relate to your current work. The following example also mentions the title affected by the changes.
+
+  $ git commit -m "AAP-516 Add external database assembly to Operator Install guide"
+   
++
+For guidelines on commit message style, see this https://chris.beams.io/posts/git-commit/#seven-rules[article].
 
 . Push the changes to your forked repository on GitHub. This backs up your local changes. 
 
   $ git push origin HEAD
 
-. Create a pull request. A pull request proposes that the changes you made to a branch in your fork be merged into a branch in the upstream repository. 
+. Create a pull request. A pull request proposes that the changes you made to a branch in your fork be merged into a branch in the upstream repository.
 
-.. While you were working on your local branch, new changes may have been merged into the upstream parent branch. To incorporate these changes, rebase your local branch against its upstream parent branch:
+.. While you were working on your issue, new changes may have been merged into the upstream parent branch. To incorporate these changes, rebase your local branch against its upstream parent branch:
 
     $ git fetch upstream
     $ git rebase upstream/master
 
-    Rebasing incorporates changes from the upstream/master parent branch, while preserving the changes you made to your local branch.
-
 .. In a web browser, navigate to the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/pulls[upstream repository] on GitHub and click **Pull requests**. 
+
+.. Click **New pull request**.
+
+.. Choose the source and destination branches for the pull request. Check them again.
+
+.. Enable the **Allow edits by maintainers** option. 
+
+.. Create a descriptive title for the pull request. Include the Jira issue number. You can edit this title later. If you plan to make further changes to the pull request, add "WIP Do not merge" to the beginning of the title.
+
+.. In the description, include:
+
+    * A link to the Jira issue
+    * The name of the books that the changes affect. Remember, if you edit a file that is used by more than one book, your changes will affect more than one book.
+    * A link to the preview of the built docs
+    * A detailed description of the pull request content
+
+.. If you plan further work on the pull request and do not want to merge it, select the **Create draft pull request**.
+
+.. Click **Create pull request** or **Draft pull request**.
+
