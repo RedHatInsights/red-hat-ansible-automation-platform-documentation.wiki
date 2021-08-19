@@ -1,1 +1,13 @@
 == Backporting commits to a release branch
+
+. Identify the commit that you want to backport to the release branch.
+. Checkout a local copy of the release branch that you want to cherry-pick to.
+. Checkout a backport branch from the release branch.
+. Cherry-pick the commit from master to the backport branch.
+. Push the backport branch to origin (your fork).
+. Rebase the local release branch against its upstream counterpart.
+. Create a PR on github from origin/backport-branch upstream/release-branch. 
+. Be careful here: GitHub defaults to setting master as the PR target. 
+. Check that you have selected the correct upstream release branch as the target.
+. Checkout the PR locally in a temporary branch and build the docs.
+. Request a review if necessary, or merge the pull request.
