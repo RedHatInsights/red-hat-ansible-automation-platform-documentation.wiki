@@ -7,22 +7,36 @@ Before you begin:
 
 The first time you contribute:
 
-. Fork the repository.
-
+. Fork the repository to create a copy in your own GutHub account.
++ 
    From the main page of the link:https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation[GitHub repository], click **Fork** in the upper right corner.
 
-. Clone the forked repository locally.
+. Open a terminal on your machine and navigate to the directory where you want to store your local copy of the repository. 
+
+. Clone the forked repository locally. 
 
 -----
-$ git clone git@github.com:<username>/red-hat-ansible-automation-platform-documentation.git
+$ git clone git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git
 -----
 
+   This sets your forked repository as a git remote called `origin`.
+ 
    If this command fails, be sure that you have link:https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account[set up an SSH key for GitHub].
 
-. Navigate to the `red-hat-ansible-automation-platform-documentation` directory.
+. In a terminal, navigate to the `red-hat-ansible-automation-platform-documentation` directory.
 
 . Set the upstream remote repository.
 
  -----
  $ git remote add -f upstream git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git
  -----
+
+Check that you have configured your git remotes correctly:
+
+----
+$ git remote -v
+origin	git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git (fetch)
+origin	git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git (push)
+upstream	git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git (fetch)
+upstream	git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git (push)
+----
