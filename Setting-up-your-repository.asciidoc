@@ -1,37 +1,37 @@
-= Setting up your repository
+== Setting up your repository
 
 Before you begin:
 
 * You must have a GitHub account.
 * You must have link:https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account[set up an SSH key for your GitHub account].
 
-The first time you contribute:
+=== Setting up your copy of the repository 
 
-. Fork the repository to create a copy in your own GutHub account.
-+ 
-   From the main page of the link:https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation[GitHub repository], click **Fork** in the upper right corner.
+. Fork the upstream repository to create a copy in your own GutHub account.
++
+From the main page of the link:https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation[GitHub repository], click **Fork** in the upper right corner.
 
 . Open a terminal on your machine and navigate to the directory where you want to store your local copy of the repository. 
 
 . Clone the forked repository locally. 
 
------
-$ git clone git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git
------
+  $ git clone git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git
 
-   This sets your forked repository as a git remote called `origin`.
- 
-   If this command fails, be sure that you have link:https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account[set up an SSH key for GitHub].
+  * The `git clone` command copies the forked repository from your account on the GitHub server into a directory called `red-hat-ansible-automation-platform-documentation` on your local machine. 
+  * It sets your forked repository as a git remote called `origin`.
++
+If the command fails, be sure that you have link:https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account[set up an SSH key for GitHub].
 
 . In a terminal, navigate to the `red-hat-ansible-automation-platform-documentation` directory.
 
-. Set the upstream remote repository.
+. Set the upstream remote repository. This configures a connection labeled `upstream` between your local cloned repository and the remote upstream repository on GitHub.
 
- -----
- $ git remote add -f upstream git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git
- -----
+  $ git remote add -f upstream git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git
 
-Check that you have configured your git remotes correctly:
+
+=== Verification
+
+Check that you have correctly configured your connections to the remote git repositories. 
 
 ----
 $ git remote -v
@@ -39,4 +39,17 @@ origin	git@github.com:<your_github_username>/red-hat-ansible-automation-platform
 origin	git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git (push)
 upstream	git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git (fetch)
 upstream	git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git (push)
+----
+
+To verify that you can access the git remotes, fetch the latest updates from upstream, and view the latest commits in the remotes.
+
+----
+$ git fetch upstream
+$ git log --oneline -n 2 upstream/master
+7c3291d (HEAD -> master, upstream/master, origin/master, origin/HEAD) Update roles and collections content in dev guide  (#142)
+f34322a First draft of operator install procedures (#154)
+
+$ git log --oneline -n 2 origin/master
+7c3291d (HEAD -> master, upstream/master, origin/master, origin/HEAD) Update roles and collections content in dev guide  (#142)
+f34322a First draft of operator install procedures (#154)
 ----
