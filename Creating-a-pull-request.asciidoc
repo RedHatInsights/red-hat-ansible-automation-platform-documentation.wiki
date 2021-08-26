@@ -23,7 +23,7 @@ Alternatively, you can create a pull request from the link:https://github.com/Re
 
 . Click **New pull request**.
 
-. Choose the source and destination branches for the pull request. Check them again.
+. Choose the source and destination branches for the pull request.
 
 . Enable the **Allow edits by maintainers** option. 
 
@@ -37,6 +37,8 @@ Alternatively, you can create a pull request from the link:https://github.com/Re
     * A detailed description of the pull request content
 
 . If you plan further work on the pull request and do not want to merge it, select the **Create draft pull request**.
+
+. Confirm that the source and destination branches for the pull request are correct.
 
 . Click **Create pull request** or **Draft pull request**.
 
