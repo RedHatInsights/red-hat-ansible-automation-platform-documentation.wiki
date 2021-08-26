@@ -39,31 +39,7 @@ For guidelines on commit message style, see this https://chris.beams.io/posts/gi
 
   $ git push origin HEAD
 
-. Create a pull request. A pull request proposes that the changes you made to a branch in your fork be merged into a branch in the upstream repository.
+. Create a pull request. A pull request proposes that the changes you made to a branch in your fork be merged into a branch in the upstream repository. See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Creating-a-pull-request[Creating a pull request].
 
-.. While you were working on your issue, new changes may have been merged into the upstream parent branch. To incorporate these changes, rebase your local branch against its upstream parent branch:
 
-    $ git fetch upstream
-    $ git rebase upstream/master
-
-.. In a web browser, navigate to the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/pulls[upstream repository] on GitHub and click **Pull requests**. 
-
-.. Click **New pull request**.
-
-.. Choose the source and destination branches for the pull request. Check them again.
-
-.. Enable the **Allow edits by maintainers** option. 
-
-.. Create a descriptive title for the pull request. Include the Jira issue number. You can edit this title later. If you plan to make further changes to the pull request, add "WIP Do not merge" to the beginning of the title.
-
-.. In the description, include:
-
-    * A link to the Jira issue
-    * The name of the books that the changes affect. Remember, if you edit a file that is used by more than one book, your changes will affect more than one book.
-    * A link to the preview of the built docs
-    * A detailed description of the pull request content
-
-.. If you plan further work on the pull request and do not want to merge it, select the **Create draft pull request**.
-
-.. Click **Create pull request** or **Draft pull request**.
 
