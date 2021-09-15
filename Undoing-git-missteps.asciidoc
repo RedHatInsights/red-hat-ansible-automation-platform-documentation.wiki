@@ -14,8 +14,9 @@ Each scenario in this article contains a link to a worked undo example.
 . in <wrong-branch>, store the changes in a stack:
 
   git stash
-
-  This command removes the changes from `wrong-branch`. To verify, execute `git status`.
+  
++
+This command removes the changes from `wrong-branch`. To verify, execute `git status`.
 
 . Checkout the feature branch where you want to move the changes:
 
@@ -29,8 +30,11 @@ Each scenario in this article contains a link to a worked undo example.
 
 See Uncommitted changes in master for an example.
 
+### You want to delete uncommitted changes in the `master` branch
 
-If you want to discard the changes without saving them, and restore `master`:
+First, be absolutely sure that you don't want to save the changes.
+
+To discard the changes without saving them, and restore `master`, use `git reset --hard`. Run `git status` to confirm that the changes are deleted:
 
 ----
 $ (master) git reset --hard HEAD
