@@ -1,0 +1,67 @@
+When you review a pull request, it can be useful to pull the PR to your local repo so you can view the code and build the docs.
+
+There are two ways to do this:
+
+. Fetch a copy of the PR into a new branch in your local repo. You cannot push changes to the PR from this local branch.
++
+This is useful if you just want to checkout a PR quickly, and do not think you need to add commits to the PR.
+. If you think you need to make changes to the PR, you must configure a `git remote` for the author's fork, and checkout a copy of the author's branch from that remote. 
++
+This is useful if the PR needs changes but the author is unavailable. 
++
+You can push changes to the author's fork if the **Enable the Allow edits by maintainers** option is checked in the PR.
+
+
+## Fetch a copy of the PR 
+
+Run the following command to fetch a copy of the PR from the upstream repo into a new branch in your local repo:
+
+  git fetch upstream pull/<PR-number>/head:<new-local-branch-name>
+
+The following example fetches a copy of PR # 219 into a new branch called `local-copy-pr-219`:
+
+  git fetch upstream pull/219/head:local-copy-pr-219
+
+#### Create a shortcut for the command to fetch a PR
+
+It is useful to create a shortcut for this command:
+
+. In your `.zshrc` or `.bashrc` file, add the following line to create a function called `aap-co`:
++
+  aap-co() { git fetch upstream pull/$1/head:pr-$1 ; }
++
+The function is called `aap-co`. The argument for the function is the PR number.
+. Save the file and execute `source ~/.zshrc` or `source ~/.bashrc`. 
+
+To fetch a copy of a PR locally, run the following command:
+
+  aap-co <#PR>
+
+The following example fetches PR #219 and creates a branch called `pr-219`. Note that it does not checkout the new branch.
+
+ $ aap-co 219
+
+
+## Create a branch that tracks the PR author's fork
+
+Run the following command to add the author's fork as a git remote:
+
+  git remote add <colleague> git@github.com:<colleague>/red-hat-ansible-automation-platform-documentation.git
+
+<colleague> is the author's GitHub ID.
+
+For example, to add ariordan's fork as a remote in your local repo:
+
+  git remote add ariordan git@github.com:ariordan/red-hat-ansible-automation-platform-documentation.git
+
+Once the git remote is set up, you can fetch from the owner's fork:
+
+  git fetch <colleague>
+
+For example, to fetch updates from ariordan's fork:
+
+  git fetch ariordan
+
+Now you can fetch the branch that the author wants to merge. Look at the PR on the GitHub UI to see the name of the branch.
+
+
