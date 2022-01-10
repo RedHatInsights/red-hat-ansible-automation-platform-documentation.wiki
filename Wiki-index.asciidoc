@@ -6,6 +6,7 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Documentation-style[Documentation style]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/git-rebase[git rebase]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Guide-components-and-structure[Guide components and structure]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your repository up to date]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/List-remote-branches[List remote branches]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Repository-directory-structure[Repository directory structure]
