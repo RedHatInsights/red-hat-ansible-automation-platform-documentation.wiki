@@ -21,7 +21,6 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/git-rebase[git rebase]
 * git cherry-pick
 * List open pull requests
-* Fetch pull requests 
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/List-remote-branches[List remote branches]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Undoing-git-missteps[Undoing git missteps]
 
