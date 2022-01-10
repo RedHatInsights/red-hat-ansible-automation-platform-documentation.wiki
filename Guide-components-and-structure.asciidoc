@@ -1,0 +1,58 @@
+# Guide components and structure
+
+
+
+### Creating a new guide
+
+This checklist helps you remember the files, directories, and symbolic links you need to set up when you are adding a new guide to the docset.
+
+Create directories in the repo
+
+- [ ] Create a directory for the main book:  `/titles/aap-on-clouds`
+- [ ] Create a directory for the assemblies: /`assemblies/aap-on-clouds`
+- [ ] Create a directory for the modules: `/modules-aap-on-clouds`
+
+Create symlinks so that it's easy to include modules and assemblies in a book
+
+- [ ] In `/assemblies/aap-on-clouds`, create a symlink to the module directory (`/modules/aap-on-clouds`)
+- [ ] In `/titles/aap-on-clouds`, create a symlink to the assembly directory (`/assemblies/aap-on-clouds`)
+- [ ] in `/titles/aap-on-clouds`, create a symlink to the attributes file (`/attributes/attributes.adoc`)
+
+Add content 
+
+- [ ] Add the Ansible on Clouds aliases to /attributes/attributes.adoc
+- [ ] Create `titles/master.adoc`
+- [ ] Create `titles/docinfo.xml`
+- [ ] Create an assembly and a couple of modules. Use the `include` statement to include them in the guide.
+
+
+
+Example of adding a symlink:
+
+```
+➜  /titles/aap-on-clouds/
+$ ln -s ../../attributes ./attributes
+```
+
+The title/aap-on-clouds directory structure after these changes:
+
+```
+➜  /titles/aap-on-clouds/
+$ tree -l .
+.
+├── aap-on-clouds -> ../../assemblies/aap-on-clouds
+│   ├── aap-on-clouds -> ../../modules/aap-on-clouds
+│   │   ├── con-about-aap-on-clouds.adoc
+│   │   └── con-why-aap-on-clouds.adoc
+│   └── assembly-intro-to-aap-on-cloud.adoc
+├── attributes -> ../../attributes
+│   └── attributes.adoc
+├── docinfo.xml
+└── master.adoc
+```
+
+#### Example: Creating the Ansible on Clouds guide
+
+* [PR#222](https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/pull/222) shows the new files and directories
+* [AAP-1668](https://issues.redhat.com/browse/AAP-1668) is the Jira issue for this work.
+
