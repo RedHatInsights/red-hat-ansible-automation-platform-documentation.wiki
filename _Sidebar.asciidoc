@@ -15,7 +15,7 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
 * Forking workflow
 * Reviewing pull requests
-* [https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
 
 === Git resources
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/git-rebase[git rebase]
