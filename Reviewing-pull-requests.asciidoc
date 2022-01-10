@@ -1,0 +1,5 @@
+
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetch a pull request from upstream and save it as a local branch]
+* Build the local branch
+* Refer to the peer review checklist for 
+* Add review comments in the pull request on the GitHub UI.
