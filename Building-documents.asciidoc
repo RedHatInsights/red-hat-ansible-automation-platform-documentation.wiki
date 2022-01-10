@@ -2,11 +2,9 @@
 
 You must have `asciidoctor` installed. See the link:https://asciibinder.net/[Asciibinder documentation] for more information on installing Asciibinder.
 
-. Navigate to the `red-hat-ansible-automation-platform-documentation` directory.
+. Navigate to the `downstream/title/<guide-name>` directory for the guide that you want to build. It contains a file called `master.adoc`.
 . Use the following command to build the guide:
-
------
-$ asciidoctor master.adoc
------
++
+  $ asciidoctor master.adoc
 
 This generates a `master.html` file that you can now view in a browser.
