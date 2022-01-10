@@ -64,4 +64,10 @@ For example, to fetch updates from ariordan's fork:
 
 Now you can fetch the branch that the author wants to merge. Look at the PR on the GitHub UI to see the name of the branch.
 
+  git checkout -b <new-local-branch> <colleague>/<branch-in-colleague's-fork>
+
+The example below checks out a copy of branch `AAP-123` from `ariordan`'s fork onto a new local branch called `ariordan-pr219-aap-123`. The convoluted local branch name references the PR number to make it easier to keep track of local branches.
+
+ git checkout -b ariordan-pr219-aap-123 ariordan/AAP-123
+
 
