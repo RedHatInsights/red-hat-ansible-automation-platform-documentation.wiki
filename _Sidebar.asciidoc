@@ -11,10 +11,11 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Updating-the-repository[Updating the repository]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Squash-multiple-commits-into-one-new-commit[Squashing commits]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Creating-a-pull-request[Creating a pull request]
-* Backporting commits to a release branch
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Backporting-commits-to-a-release-branch[Backporting commits to a release branch]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
 * Forking workflow
 * Reviewing pull requests
+* [https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
 
 === Git resources
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/git-rebase[git rebase]
