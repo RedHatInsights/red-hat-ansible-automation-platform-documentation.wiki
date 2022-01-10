@@ -5,9 +5,9 @@ When you are working with a team on a repository, it is important to keep your w
 == Rebasing local tracked branches with upstream branches
 
 . Navigate to the branch that you want to sync with upstream.
-
++
   git checkout <tracked_branch>
-
++
 . Fetch all commits from upstream.
 
   git fetch upstream
@@ -19,6 +19,13 @@ When you are working with a team on a repository, it is important to keep your w
 . Push your local branch to your forked repo.
 
   git push origin <tracked-branch>
+
+The following example syncs your local `master` branch with the `upstream/master` branch:
+
+  $ git checkout master
+  $ git fetch upstream
+  $ git rebase upstream/master
+  $ git push origin master
 
 == Rebasing a topic branch with its upstream parent branch
 
@@ -33,13 +40,15 @@ As you work on your topic branch, it is important to incorporate new commits fro
 
 **Identify the parent branch**
 
-* If you created your topic branch by branching from master, rebase upstream changes to master with your topic branch. 
-* If you created your topic branch by branching from a release branch, rebase upstream changes to the release branch with your topic branch.
-* If you created your topic branch by branching from an upstream feature branch, you must rebase upstream changes to the upstream feature branch with your topic branch.
+* If you created your topic branch by branching from `master`, rebase upstream changes to master with your topic branch.
+
+* If you created your topic branch by branching from a release branch, rebase changes to the upstream release branch with your topic branch.
+
+* If you created your topic branch by branching from an upstream feature branch, you must rebase changes in the upstream feature branch with your topic branch.
 
 **Rebase commits from the parent branch onto the topic branch**
 
-. Checkout your topic branch
+. Checkout your local topic branch
 
   git checkout <topic_branch>
 
@@ -47,7 +56,7 @@ As you work on your topic branch, it is important to incorporate new commits fro
 
   git fetch upstream
 
-. Rebase upstream changes with your local branch
+. Rebase upstream changes to the parent branch with your local branch
 
   git rebase upstream/<parent_branch>
 
