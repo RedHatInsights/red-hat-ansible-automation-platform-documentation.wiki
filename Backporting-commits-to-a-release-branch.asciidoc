@@ -1,13 +1,33 @@
 == Backporting commits to a release branch
 
-. Identify the commit that you want to backport to the release branch.
-. Checkout a local copy of the release branch that you want to cherry-pick to.
-. Checkout a backport branch from the release branch.
-. Cherry-pick the commit to the backport branch.
+. Identify the commit that you want to backport to the release branch. The code below shows the most recent commits in the `master` branch. If you wanted to backport PR#219, the commit to backport is `2c3ad06`.
++
+  $ git log --oneline -n 2 upstream/master
+  2c3ad06 Platform - Fixes to platform upgrade docs (#219)
+  d5ab21c Merge pull request #215 from TarikFD/aap-1492
++
+. Fetch the latest changes from the upstream repo.
++
+  git fetch upstream
++
+. Sync your local `master` branch with the upstream repo. See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your repository up to date].
+. Create a new local backport branch from the upstream release branch. 
++
+  git checkout -b backport-2.1-<PR#> upstream/2.1 
++
+When naming the branch, it's useful to include the release branch name and the PR number that you want to backport. For instance, if you were backporting the commit for PR#219 to the `2.1` branch, you could call the branch `backport-2.1-209`. This is not mandatory, but it's useful if you are backporting multiple PRs to multiple release branches.
+. Checkout the new local backport branch. Cherry-pick the commit that you identified in step 1 to the backport branch.
++
+  $ git checkout backport-2.1-209
+  $ git cherry-pick 2c3ad06
++
 . Push the backport branch to origin (your fork).
-. Rebase the local release branch against its upstream counterpart.
-. Create a PR on github from origin/backport-branch to upstream/release-branch. 
-. Be careful here: GitHub defaults to setting master as the PR target. 
-. Check that you have selected the correct upstream release branch as the target.
-. Checkout the PR locally in a temporary branch and build the docs.
++
+  git push origin backport-2.1-209
++
+. Create a backport pull request on GitHub from `origin/<backport-branch-name>`on your fork to `upstream/release-branch`. 
+. Be careful here: GitHub defaults to setting `master` as the target branch in a new PR. 
++
+**Check that you have selected the correct upstream release branch as the target branch in the backport PR.**
+. https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Checkout the backport PR locally in a temporary branch] and build the docs.
 . Request a review if necessary, or merge the pull request.
