@@ -50,9 +50,9 @@ Run the following command to add the author's fork as a git remote:
 
 <colleague> is the author's GitHub ID.
 
-For example, to add ariordan's fork as a remote in your local repo:
+For example, to add ariordan-redhat's fork as a remote in your local repo:
 
-  git remote add ariordan git@github.com:ariordan/red-hat-ansible-automation-platform-documentation.git
+  git remote add ariordan git@github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git
 
 Once the git remote is set up, you can fetch from the owner's fork:
 
