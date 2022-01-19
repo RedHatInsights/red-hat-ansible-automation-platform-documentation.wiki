@@ -46,9 +46,10 @@ The following example fetches PR #219 and creates a branch called `pr-219`. Note
 
 Run the following command to add the author's fork as a git remote:
 
-  git remote add <colleague> git@github.com:<colleague>/red-hat-ansible-automation-platform-documentation.git
+  git remote add <colleague> git@github.com:<colleague-id>/red-hat-ansible-automation-platform-documentation.git
 
-<colleague> is the author's GitHub ID.
+<colleague-id> is the author's GitHub ID.
+<colleague> is a name you choose for the git remote that points to your colleague's fork.
 
 For example, to add ariordan-redhat's fork as a remote in your local repo:
 
@@ -58,7 +59,7 @@ Once the git remote is set up, you can fetch from the owner's fork:
 
   git fetch <colleague>
 
-For example, to fetch updates from ariordan's fork:
+For example, to fetch updates from ariordan-redhat's fork:
 
   git fetch ariordan
 
