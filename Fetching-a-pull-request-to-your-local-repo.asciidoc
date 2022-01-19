@@ -46,11 +46,12 @@ The following example fetches PR #219 and creates a branch called `pr-219`. Note
 
 Run the following command to add the author's fork as a git remote:
 
-  git remote add <colleague> git@github.com:<colleague-id>/red-hat-ansible-automation-platform-documentation.git
+  git remote add <colleague> git@github.com:<colleague-github-id>/red-hat-ansible-automation-platform-documentation.git
 
-<colleague-id> is the author's GitHub ID, for example, `_ariordan-redhat_`
+<colleague-github-id> is the author's GitHub ID, for example, `_ariordan-redhat_`
 
-<colleague> is a name you choose for the git remote that points to your colleague's fork. For example, you could use `_ariordan_` to refer to `_ariordan-redhat_`'s fork.
+<colleague> is a name you choose for your git remote that points to your colleague's fork. 
+For example, you could use `_ariordan_` to refer to the `_ariordan-redhat_` fork.
 
 For example, to add ariordan-redhat's fork as a remote in your local repo:
 
