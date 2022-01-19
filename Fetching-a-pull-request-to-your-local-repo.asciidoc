@@ -53,7 +53,7 @@ Run the following command to add the author's fork as a git remote:
 <colleague> is a name you choose for your git remote that points to your colleague's fork. 
 For example, you could use `_ariordan_` to refer to the `_ariordan-redhat_` fork.
 
-For example, to add ariordan-redhat's fork as a remote in your local repo:
+This example adds the `_ariordan-redhat_` fork as a remote called `_ariordan_` in your local repo:
 
   git remote add ariordan git@github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git
 
@@ -61,7 +61,7 @@ Once the git remote is set up, you can fetch from the owner's fork:
 
   git fetch <colleague>
 
-For example, to fetch updates from ariordan-redhat's fork:
+For example, to fetch updates from the `_ariordan_` remote:
 
   git fetch ariordan
 
