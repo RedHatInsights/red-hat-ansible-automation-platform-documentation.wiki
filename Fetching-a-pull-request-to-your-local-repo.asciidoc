@@ -1,4 +1,4 @@
-When you review a pull request, it can be useful to fetch the changes to your local repo so you can view the code and build the docs.
+When you review a pull request, it can be useful to fetch the branch to your local repo so you can view the code and build the docs.
 
 There are two ways to do this:
 
