@@ -69,15 +69,15 @@ Now you can fetch the branch that the author wants to merge. Look at the PR on t
 
   git checkout -b <new-local-branch> <colleague>/<branch-in-colleague's-fork>
 
-The example below checks out a copy of branch `AAP-123` from the `ariordan` remote onto a new local branch called `ariordan-pr219-aap-123`. The convoluted local branch name references the PR number to make it easier to keep track of local branches.
+The example below checks out a copy of branch `AAP-123` from the `_ariordan_` remote onto a new local branch called `ariordan-pr219`. The convoluted local branch name references the PR number to make it easier to keep track of local branches.
 
- git checkout -b ariordan-pr219-aap-123 ariordan/AAP-123
+ git checkout -b ariordan-pr219 ariordan/AAP-123
 
 Once you have made your changes, you can push your changes to the PR using this command:
 
  git push <colleague> HEAD:<branch-in-colleague's-fork>
 
-Following the previous example, this command pushes the changes made to your local branch to PR219 on GitHub:
+Following the previous example, this command pushes the changes made to your local branch (`ariordan-pr219`) to the `AAP-123` branch in the `_ariordan_` fork on GitHub:
 
  git push ariordan HEAD:AAP-123
 
