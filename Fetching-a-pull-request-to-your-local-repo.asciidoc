@@ -81,3 +81,4 @@ Following the previous example, this command pushes the changes made to your loc
 
  git push ariordan HEAD:AAP-123
 
+Your colleague's PR automatically updates to show the commit that you added to the branch on their fork.
