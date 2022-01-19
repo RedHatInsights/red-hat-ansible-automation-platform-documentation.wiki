@@ -9,7 +9,7 @@ This is useful if you just want to checkout a PR quickly, and do not think you n
 +
 This is useful if the PR needs changes but the author is unavailable. 
 +
-You can push changes to the author's fork if the **Enable the Allow edits by maintainers** option is checked in the PR.
+You can push changes to the author's fork if the **Allow edits from maintainers** option is checked in the PR.
 
 
 ## Fetch a copy of the PR 
