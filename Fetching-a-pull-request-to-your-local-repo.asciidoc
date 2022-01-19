@@ -44,6 +44,8 @@ The following example fetches PR #219 and creates a branch called `pr-219`. Note
 
 ## Create a branch that tracks the PR author's fork
 
+### Configure a git remote that points to someone else's fork
+
 Run the following command to add the author's fork as a git remote:
 
   git remote add <colleague> git@github.com:<colleague-github-id>/red-hat-ansible-automation-platform-documentation.git
@@ -56,6 +58,8 @@ For example, you could use `_ariordan_` to refer to the `_ariordan-redhat_` fork
 This example adds the `_ariordan-redhat_` fork as a remote called `_ariordan_` in your local repo:
 
   git remote add ariordan git@github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git
+
+### Checkout a branch from a remote repository
 
 Once the git remote is set up, you can fetch from the owner's fork:
 
@@ -73,7 +77,9 @@ The example below checks out a copy of branch `AAP-123` from the `_ariordan_` re
 
  git checkout -b ariordan-pr219 ariordan/AAP-123
 
-Once you have made your changes, you can push your changes to your colleague's branch on GitHub using this command:
+### Push your local changes to a branch on a remote repository
+
+Once you have committed your changes to the local copy of your colleague's branch, push your changes to your colleague's branch on GitHub using this command:
 
  git push <colleague> HEAD:<branch-in-colleague's-fork>
 
