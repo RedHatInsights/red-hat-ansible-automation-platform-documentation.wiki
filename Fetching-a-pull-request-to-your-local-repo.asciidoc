@@ -72,4 +72,11 @@ The example below checks out a copy of branch `AAP-123` from the `ariordan` remo
 
  git checkout -b ariordan-pr219-aap-123 ariordan/AAP-123
 
+Once you have made your changes, you can push your changes to the PR using this command:
+
+ git push <colleague> HEAD:<branch-in-colleague's-fork>
+
+Following the previous example, this command pushes the changes made to your local branch to PR219 on GitHub:
+
+ git push ariordan HEAD:AAP-123
 
