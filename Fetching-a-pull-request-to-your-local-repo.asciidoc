@@ -73,7 +73,7 @@ The example below checks out a copy of branch `AAP-123` from the `_ariordan_` re
 
  git checkout -b ariordan-pr219 ariordan/AAP-123
 
-Once you have made your changes, you can push your changes to the PR using this command:
+Once you have made your changes, you can push your changes to your colleague's branch on GitHub using this command:
 
  git push <colleague> HEAD:<branch-in-colleague's-fork>
 
