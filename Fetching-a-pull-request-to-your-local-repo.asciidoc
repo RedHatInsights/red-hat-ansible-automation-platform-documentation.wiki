@@ -88,3 +88,28 @@ Following the previous example, this command pushes the changes made to your loc
  git push ariordan HEAD:AAP-123
 
 Your colleague's PR automatically updates to show the commit that you added to the branch on their fork.
+If your colleague needs to make further changes to their PR, they need to fetch the changes that you pushed to their fork.
+
+### Fetch changes from a branch in your fork to your local repo 
+
+1. Use the following command to fetch the changes from the fork (`origin`):
++
+```
+$ git fetch origin
+remote: Enumerating objects: 19, done.
+remote: Counting objects: 100% (19/19), done.
+remote: Compressing objects: 100% (9/9), done.
+remote: Total 10 (delta 8), reused 3 (delta 1), pack-reused 0
+Unpacking objects: 100% (10/10), done.
+From github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation
+   ce7250c..5b17d07  aap-597-cli-operator-install -> origin/aap-597-cli-operator-install 
+```
+2. To incorporate the changes from `origin` into the local branch:
++
+```
+$ git rebase origin/aap-597-cli-operator-install
+First, rewinding head to replay your work on top of it...
+Fast-forwarded aap-597-cli-operator-install to origin/aap-597-cli-operator-install.
+```
+
+If you make more changes to your local branch, you may have to use a force-push (`git push -f`) to push your new commits to your fork.
