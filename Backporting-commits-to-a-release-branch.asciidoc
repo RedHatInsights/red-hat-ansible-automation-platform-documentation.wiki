@@ -33,5 +33,4 @@ Be careful here: GitHub defaults to setting `master` as the target branch in a n
 +
 . **Check that you have selected the correct upstream release branch as the target branch for your backport PR.**
 .  Request a review if necessary. The reviewer can https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[checkout a copy of a the backport PR locally] and build the docs to validate your changes.
-. Request a review if necessary
 . After approval from a reviewer, the pull request is ready to merge.
