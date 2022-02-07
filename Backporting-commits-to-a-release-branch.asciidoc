@@ -21,6 +21,7 @@ When naming the branch, it's useful to include the release branch name and the P
   $ git checkout backport-2.1-209
   $ git cherry-pick 2c3ad06
 +
+If you need to add more than one commit to your backport branch, cherry-pick the oldest commit first.
 . Push the backport branch to origin (your fork).
 +
   git push origin backport-2.1-209
