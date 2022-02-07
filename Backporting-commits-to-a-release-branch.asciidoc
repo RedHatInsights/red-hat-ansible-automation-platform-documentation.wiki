@@ -26,7 +26,7 @@ If you need to add more than one commit to your backport branch, cherry-pick the
 +
   git push origin backport-2.1-209
 +
-. Create a backport pull request on GitHub from `origin/<backport-branch-name>`on your fork to `upstream/release-branch`. 
+. Create a backport pull request on GitHub from `origin/<backport-branch-name>` on your fork to `upstream/release-branch`. 
 . Be careful here: GitHub defaults to setting `master` as the target branch in a new PR. 
 +
 **Check that you have selected the correct upstream release branch as the target branch in the backport PR.**
