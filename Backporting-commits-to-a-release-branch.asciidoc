@@ -22,6 +22,7 @@ When naming the branch, it's useful to include the release branch name and the P
   $ git cherry-pick 2c3ad06
 +
 If you need to add more than one commit to your backport branch, cherry-pick the oldest commit first.
+. Build the docs on the backport branch and verify that the docs look ok.
 . Push the backport branch to origin (your fork).
 +
   git push origin backport-2.1-209
@@ -31,5 +32,6 @@ If you need to add more than one commit to your backport branch, cherry-pick the
 Be careful here: GitHub defaults to setting `master` as the target branch in a new PR. 
 +
 . **Check that you have selected the correct upstream release branch as the target branch for your backport PR.**
-. https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Checkout the backport PR locally in a temporary branch] and build the docs.
-. Request a review if necessary, or merge the pull request.
+.  Request a review if necessary. The reviewer can https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[checkout a copy of a the backport PR locally] and build the docs to validate your changes.
+. Request a review if necessary
+. After approval from a reviewer, the pull request is ready to merge.
