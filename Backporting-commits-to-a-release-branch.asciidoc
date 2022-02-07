@@ -30,6 +30,6 @@ If you need to add more than one commit to your backport branch, cherry-pick the
 +
 Be careful here: GitHub defaults to setting `master` as the target branch in a new PR. 
 +
-. **Check that you have selected the correct upstream release branch as the target branch in the backport PR.**
+. **Check that you have selected the correct upstream release branch as the target branch for your backport PR.**
 . https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Checkout the backport PR locally in a temporary branch] and build the docs.
 . Request a review if necessary, or merge the pull request.
