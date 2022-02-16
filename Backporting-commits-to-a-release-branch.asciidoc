@@ -1,5 +1,22 @@
 == Backporting commits to a release branch
 
+==== About backporting
+
+Backporting is when you apply a commit from `master` to a release branch, for example `2.1`.
+We use the `git cherry-pick` command to identify the commit and apply it to the release branch.
+
+==== Brief overview of the backporting process
+
+. Identify the commit(s) in `master` that you need to apply to the release branch.
+. Checkout a new backport branch locally from the upstream release branch.
+. Cherry-pick the commit(s) onto the backport branch. If you need to cherry-pick more than one commit, start with the oldest commit.
+. Push the local backport branch to your fork.
+. Create a pull request to merge the backport branch on your fork into the upstream release branch.
+
+For a worked example of backporting a commit from `master` to the `2.0-ea` release branch, see https://docs.google.com/document/d/1xo4nsAEEf9wcYKRQDxAh9Fc71xissNky2b_3zvVWIaU/edit[this google doc].
+
+==== Procedure
+
 . Identify the commit that you want to backport to the release branch. The code below shows the most recent commits in the `master` branch. If you wanted to backport PR#219, the commit to backport is `2c3ad06`.
 +
   $ git log --oneline -n 2 upstream/master
