@@ -1,24 +1,22 @@
-# Guide components and structure
-
-
-
-### Creating a new guide
+# Creating a new guide
 
 This checklist helps you remember the files, directories, and symbolic links you need to set up when you are adding a new guide to the docset.
 
-Create directories in the repo
+Create directories in the repo:
 
 - [ ] Create a directory for the main book:  `/titles/aap-on-clouds`
 - [ ] Create a directory for the assemblies: /`assemblies/aap-on-clouds`
 - [ ] Create a directory for the modules: `/modules-aap-on-clouds`
 
-Create symlinks so that it's easy to include modules and assemblies in a book
+Create symlinks so that it's easy to include modules and assemblies in a book:
 
 - [ ] In `/assemblies/aap-on-clouds`, create a symlink to the module directory (`/modules/aap-on-clouds`)
 - [ ] In `/titles/aap-on-clouds`, create a symlink to the assembly directory (`/assemblies/aap-on-clouds`)
 - [ ] in `/titles/aap-on-clouds`, create a symlink to the attributes file (`/attributes/attributes.adoc`)
+- [ ] in `/titles/aap-on-clouds`, create a symlink to the images directory (`~/<path_to_your_repo>/downstream/images`)
 
-Add content 
+
+Add content:
 
 - [ ] Add the Ansible on Clouds aliases to /attributes/attributes.adoc
 - [ ] Create `titles/master.adoc`
