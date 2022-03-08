@@ -1,0 +1,99 @@
+# Adding a preview docs built to Fileshare
+
+When you build a document, the rendered docs are contained in a subfolder called `/build`.
+
+You can copy the built document to a Fileshare account and share a link so that stakeholders can see a preview of your docs.
+
+https://docs.google.com/document/d/13LwDiaFoeV3LiFwEfQ7iXsdKDpC70eKrFw6GVXQB8iQ/edit[This Google doc] by Dayle Parker describes how to copy your built docs to Fileshare.
+
+### Setting up a directory for your built docs in Fileshare
+
+. Connect to the VPN
+. Use the following command connect to the Fileshare server:
++
+  $ ssh <your_fileshare>
++
+  $ ssh ariordan@file.emea.redhat.com
++
+Enter your Kerberos password.
+. Navigate to the `/public_html` directory. Files and subfolders in this directory are viewable by Red Hat associates.
++
+ [ariordan@file01 ~]$ pwd
+     /home/remote/ariordan
+ [ariordan@file01 ~]$ cd public_html
++
+. Create a directory in `/public_html` directory for your preview doc. It's useful to include the doc title and the date in the directory name. This is not a requirement, but it is good practice to delete obsolete docs from your Fileshare instance.
++
+ [ariordan@file01 ~]$ mkdir <preview_directory>
++
+ [ariordan@file01 ~]$ mkdir aap-on-azure-220308
++
+. Exit from the `ssh` session
++
+ [ariordan@file01 ~]$ exit
+ logout
+ Connection to file.emea.redhat.com closed.
+
+
+### Copying your built docs to Fileshare
+
+. Connect to the VPN
+. Navigate to the directory in `/titles` that contains the main `master.adoc` file for the doc that you want to build.
++
+  $ cd titles/aap-on-azure
++
+. Build the docs locally. The built docs are in the `/build` directory.
++
+  $ ls
+  aap-on-azure attributes   build        docinfo.xml  images       master.adoc
++
+. Copy the contents of the `/build` directory to Fileshare:
++
+  $ scp -r build/ <your_fileshare>:public_html/<preview_directory>
++
+  $ scp -r build/ ariordan@file.emea.redhat.com:public_html/aap-on-azure-220308
++
+. To view the built docs on Fileshare, open the following URL in a browser:
++
+  http://<your_fileshare>/<preview_directory>/tmp/en-US/html-single/
++
+  http://file.emea.redhat.com/~ariordan/aap-on-azure-220308/tmp/en-US/html-single/
++
+
+
+
+## Example output for SSH to Fileshare
+
+```
+$ ssh ariordan@file.emea.redhat.com
+ariordan@file.emea.redhat.com's password:
+Last login: Wed Mar  2 09:37:53 2022 from 10.33.36.182
+
+   **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **
+
+               This is a Private Computing System Network.
+
+    This system is for use only by authorized users.  If you do not have
+    authorization, discontinue use at once.
+
+    Your use of this system, and all information or communications stored
+    on or transmitted to or through it by you, with or without authority,
+    or in excess of your authority, is subject to review, monitoring, and
+    recording by system personnel, without notice or permission.  Any
+    information or data thus obtained by system personnel also is subject
+    to review by law enforcement and judicial officials in connection with
+    the investigation or prosecution of possible criminal activity
+    involving the system.  If you now continue use of the system, you
+    expressly consent to these conditions of use.
+
+   **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **  **
+
+   NOTE: This server is under puppet control!  Local changes may be lost.
+
+OS:   RedHat 6.10 2.6.32-754.43.1.el6.x86_64
+Env:  (env: prod) (area: ams2)
+HW:   (manufacturer: Red Hat) (product: RHEV Hypervisor)
+[file01.intranet.prod.int.ams2.redhat.com] [13:25:50-0500]
+[ariordan@file01 ~]$
+```
+
