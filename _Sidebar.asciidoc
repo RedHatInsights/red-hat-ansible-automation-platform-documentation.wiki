@@ -1,6 +1,6 @@
 === About this repository
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Repository-directory-structure[Repository directory structure]
-* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Guide-components-and-structure[Creating a new guide]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Creating-a-new-guide[Creating a new guide]
 * Repository branch structure
 
 === https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Contributing-to-this-repository[Contributing to this repository]
