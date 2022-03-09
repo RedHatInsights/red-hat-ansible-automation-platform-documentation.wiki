@@ -53,6 +53,7 @@ Enter your Kerberos password.
 +
   $ scp -r build/ ariordan@file.emea.redhat.com:public_html/aap-on-azure-220308
 +
+Enter your Kerberos password.
 . To view the built docs on Fileshare, open the following URL in a browser:
 +
   http://<your_fileshare>/<preview_directory>/tmp/en-US/html-single/
