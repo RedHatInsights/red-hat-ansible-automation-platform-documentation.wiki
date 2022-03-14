@@ -19,7 +19,7 @@ The examples below show the process for copying docs to the space allocated to `
 
 ### Setting up a directory for your built docs in Fileshare
 
-. Connect to the VPN
+. Connect to the VPN.
 . Use the following command connect to the Fileshare server:
 +
   $ ssh <username>@<fileshare_server>
@@ -31,7 +31,7 @@ Enter your Kerberos password.
 +
   $ mkdir public_html
 +
-Navigate to the `/public_html` directory. Files and subfolders in this directory are viewable by Red Hat associates.
+. Navigate to the `/public_html` directory. Files and subfolders in this directory are viewable by Red Hat associates.
 +
  [ariordan@file01 ~]$ pwd
      /home/remote/ariordan
@@ -44,7 +44,7 @@ Navigate to the `/public_html` directory. Files and subfolders in this directory
  [ariordan@file01 ~]$ mkdir aap-on-azure-220308
 +
 You do not have to create a new directory every time you want to copy files to Fileshare.
-. Exit from the `ssh` session
+. Exit from the `ssh` session:
 +
  [ariordan@file01 ~]$ exit
  logout
@@ -53,12 +53,12 @@ You do not have to create a new directory every time you want to copy files to F
 
 ### Copying your built docs to Fileshare
 
-- If you use bccutil to build your docs, the build is located in the `/build` directory in your title directory. 
-- If you use asciidoctor to build your docs, the built doc (`master.html`) is located in your title directory.
+- If you use `bccutil` to build your docs, the build is located in the `/build` directory in your title directory. 
+- If you use `asciidoctor` to build your docs, the built doc (`master.html`) is located in your title directory.
 
-### Copying the contents of a /build directory to Fileshare
+#### Copying the contents of a /build directory to Fileshare
 
-. Connect to the VPN
+. Connect to the VPN.
 . Navigate to the directory in `/titles` that contains the main `master.adoc` file for the doc that you want to build.
 +
   $ cd titles/aap-on-azure
@@ -83,7 +83,7 @@ Enter your Kerberos password.
 +
 
 
-### Copying master.html to Fileshare
+#### Copying master.html to Fileshare
 
 . Connect to the VPN
 . Navigate to the directory in `/titles` that contains the the doc that you want to build.
