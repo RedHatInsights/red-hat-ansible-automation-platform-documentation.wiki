@@ -6,13 +6,15 @@ This article describes how to do the following:
 - Identify a link to your directory on Fileshare so that stakeholders can see a preview of your document. 
 
 
-### Your Fileshare homedir
+### Your Fileshare instance
 
-When you are allocated a Fileshare instance, IT provides a Fileshare `homedir`, or home directory. 
+When you are allocated a Fileshare instance, IT allocates space on a server to you. 
 
-Within this article, `<your_fileshare_homedir>` refers to your own Fileshare home directory. 
+- `<fileshare_server>` refers to the server where your Fileshare instance is, for example `file.emea.redhat.com` or `file.rdu.redhat.com`.
+- `<username>` is your Kerberos ID, for example `ariordan` or `lmodemal`.
 
-The examples below show the process for copying docs to a the `public_html` directory in the `ariordan@file.emea.redhat.com` home directory.
+
+The examples below show the process for copying docs to a the `public_html` directory in `ariordan`'s space in the `file.emea.redhat.com` Fileshare server.
 
 
 ### Setting up a directory for your built docs in Fileshare
@@ -20,12 +22,10 @@ The examples below show the process for copying docs to a the `public_html` dire
 #### Before you begin
 
 
-
-
 . Connect to the VPN
 . Use the following command connect to the Fileshare server:
 +
-  $ ssh <your_fileshare_homedir>
+  $ ssh <username>@<fileshare_server>
 +
   $ ssh ariordan@file.emea.redhat.com
 +
@@ -67,14 +67,14 @@ Navigate to the `/public_html` directory. Files and subfolders in this directory
 +
 . Copy the contents of the `/build` directory to Fileshare:
 +
-  $ scp -r build/ <your_fileshare_homedir>:public_html/<preview_directory>
+  $ scp -r build/ <username>@<fileshare_server>:public_html/<preview_directory>
 +
   $ scp -r build/ ariordan@file.emea.redhat.com:public_html/aap-on-azure-220308
 +
 Enter your Kerberos password.
 . To view the built docs on Fileshare, open the following URL in a browser:
 +
-  http://<your_fileshare_homedir>/<preview_directory>/tmp/en-US/html-single/
+  http://<fileshare_server>/~<username>/<preview_directory>/tmp/en-US/html-single/
 +
   http://file.emea.redhat.com/~ariordan/aap-on-azure-220308/tmp/en-US/html-single/
 +
