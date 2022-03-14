@@ -14,6 +14,7 @@ Red Hat Ansible Automation Platform documentation is written in Asciidoc. To lea
 
 The Red Hat Customer Content Services team uses the link:https://redhat-documentation.github.io/supplementary-style-guide/[Red Hat supplementary style guide for product documentation] and The IBM Style Guide as its primary sources for technical writing conventions and style guidelines. 
 
-You can access the https://www.ibm.com/docs/en/ibm-style[IBM Style Guide online]. This is easier to navigate and search than the PDF of the IBM style Guide in the CCS folder on link:https://source.redhat.com/groups/public/ccs/ccs_folder/ibm_style_guide/[IBM Style Guide on The Source]. The first time you access the online IBM Style Guide, it asks for an IBMid. Enter your Red Hat email. That's all you need to authenticate. 
+You can access the https://www.ibm.com/docs/en/ibm-style[IBM Style Guide online]. The first time you access the online IBM Style Guide, it asks for an IBMid. Enter your Red Hat email. That's all you need to authenticate. 
+The IBM Style Guide online is easier to navigate and search than the link:https://source.redhat.com/groups/public/ccs/ccs_folder/ibm_style_guide/[IBM Style Guide PDF] in the CCS folder on The Source. 
 
 Refer first to the Red Hat supplementary style guide for product documentation for style guidance and conventions. If a topic is not included there, it means we follow the convention as established in the IBM Style Guide. For a checklist of good practices in technical writing, see the https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSENABLE&title=IBM+Style+Guide%3A+quick+reference[IBM Style Guide quick reference].
