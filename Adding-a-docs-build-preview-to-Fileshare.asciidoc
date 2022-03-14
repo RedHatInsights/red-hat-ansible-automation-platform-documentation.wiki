@@ -1,17 +1,28 @@
 # Adding a docs build preview to Fileshare
 
-When you build a document, the rendered docs are contained in a subfolder called `/build`.
+This article describes how to do the following:
 
-You can copy the built document to a Fileshare account and share a link so that stakeholders can see a preview of your docs.
+- Copy a built AAP document from a local `/build` directory to a directory in your Fileshare instance.
+- Identify a link to your directory on Fileshare so that stakeholders can see a preview of your document. 
 
-https://docs.google.com/document/d/13LwDiaFoeV3LiFwEfQ7iXsdKDpC70eKrFw6GVXQB8iQ/edit[This Google doc] by Dayle Parker describes how to copy your built docs to Fileshare.
+
+### Your Fileshare homedir
+
+When you are allocated a Fileshare instance, IT provides a Fileshare `homedir`, or home directory. 
+
+Within this article, `<your_fileshare_homedir>` refers to your own Fileshare home directory. 
+
+Your Fileshare home directory contains a directory called `public_html`. Associates who are connected to the VPN can open links to view the contents of your `public_html` directory.
+
+The examples below show the process for copying docs to a the `public_html` directory in the `ariordan@file.emea.redhat.com` home directory.
+
 
 ### Setting up a directory for your built docs in Fileshare
 
 . Connect to the VPN
 . Use the following command connect to the Fileshare server:
 +
-  $ ssh <your_fileshare>
+  $ ssh <your_fileshare_homedir>
 +
   $ ssh ariordan@file.emea.redhat.com
 +
@@ -49,14 +60,14 @@ Enter your Kerberos password.
 +
 . Copy the contents of the `/build` directory to Fileshare:
 +
-  $ scp -r build/ <your_fileshare>:public_html/<preview_directory>
+  $ scp -r build/ <your_fileshare_homedir>:public_html/<preview_directory>
 +
   $ scp -r build/ ariordan@file.emea.redhat.com:public_html/aap-on-azure-220308
 +
 Enter your Kerberos password.
 . To view the built docs on Fileshare, open the following URL in a browser:
 +
-  http://<your_fileshare>/<preview_directory>/tmp/en-US/html-single/
+  http://<your_fileshare_homedir>/<preview_directory>/tmp/en-US/html-single/
 +
   http://file.emea.redhat.com/~ariordan/aap-on-azure-220308/tmp/en-US/html-single/
 +
@@ -98,3 +109,7 @@ HW:   (manufacturer: Red Hat) (product: RHEV Hypervisor)
 [ariordan@file01 ~]$
 ```
 
+## Resources
+
+
+https://docs.google.com/document/d/13LwDiaFoeV3LiFwEfQ7iXsdKDpC70eKrFw6GVXQB8iQ/edit[A Google doc] by Dayle Parker describes how to copy your built docs to Fileshare.
