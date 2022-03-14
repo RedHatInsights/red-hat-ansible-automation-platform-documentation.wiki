@@ -1,4 +1,4 @@
-# Adding a preview docs built to Fileshare
+# Adding a preview docs build to Fileshare
 
 When you build a document, the rendered docs are contained in a subfolder called `/build`.
 
