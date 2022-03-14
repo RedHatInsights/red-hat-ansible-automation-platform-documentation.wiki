@@ -12,12 +12,15 @@ When you are allocated a Fileshare instance, IT provides a Fileshare `homedir`, 
 
 Within this article, `<your_fileshare_homedir>` refers to your own Fileshare home directory. 
 
-Your Fileshare home directory contains a directory called `public_html`. Associates who are connected to the VPN can open links to view the contents of your `public_html` directory.
-
 The examples below show the process for copying docs to a the `public_html` directory in the `ariordan@file.emea.redhat.com` home directory.
 
 
 ### Setting up a directory for your built docs in Fileshare
+
+#### Before you begin
+
+
+
 
 . Connect to the VPN
 . Use the following command connect to the Fileshare server:
@@ -27,7 +30,11 @@ The examples below show the process for copying docs to a the `public_html` dire
   $ ssh ariordan@file.emea.redhat.com
 +
 Enter your Kerberos password.
-. Navigate to the `/public_html` directory. Files and subfolders in this directory are viewable by Red Hat associates.
+. If you are using Fileshare for the first time, you must create a directory called `public_html`:
++
+  $ mkdir public_html
++
+Navigate to the `/public_html` directory. Files and subfolders in this directory are viewable by Red Hat associates.
 +
  [ariordan@file01 ~]$ pwd
      /home/remote/ariordan
