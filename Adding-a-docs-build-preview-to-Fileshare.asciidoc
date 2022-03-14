@@ -14,7 +14,7 @@ When you are allocated a Fileshare instance, IT allocates space on a server to y
 - `<username>` is your Kerberos ID, for example `ariordan` or `lmodemal`.
 
 
-The examples below show the process for copying docs to a the `public_html` directory in `ariordan`'s space in the `file.emea.redhat.com` Fileshare server.
+The examples below show the process for copying docs to the space allocated to `ariordan` in the `file.emea.redhat.com` Fileshare server.
 
 
 ### Setting up a directory for your built docs in Fileshare
@@ -43,6 +43,7 @@ Navigate to the `/public_html` directory. Files and subfolders in this directory
 +
  [ariordan@file01 ~]$ mkdir aap-on-azure-220308
 +
+You do not have to create a new directory every time you want to copy files to Fileshare.
 . Exit from the `ssh` session
 +
  [ariordan@file01 ~]$ exit
