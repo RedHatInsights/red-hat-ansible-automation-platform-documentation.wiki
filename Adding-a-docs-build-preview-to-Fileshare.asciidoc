@@ -147,6 +147,34 @@ HW:   (manufacturer: Red Hat) (product: RHEV Hypervisor)
 [ariordan@file01 ~]$
 ```
 
+## Example output for copying master.html to Fileshare
+
+```
+$ scp -r index.html ariordan@file.emea.redhat.com:public_html/docs/spare
+ariordan@file.emea.redhat.com's password:
+index.html                                    100%   78KB 239.5KB/s   00:00
+```
+
+## Example output for copying /build to Fileshare
+
+The example output for this command has been truncated.
+
+```
+$ scp -r build/ ariordan@file.emea.redhat.com:public_html/aap-on-azure-march-01
+ariordan@file.emea.redhat.com's password:
+publican.cfg                                                                                                                              100%  338     4.7KB/s   00:00
+master.ent                                                                                                                                100%  189     1.9KB/s   00:00
+aap-on-azure-architecture.png                                                                                                             100%  252KB 315.7KB/s   00:00
+icon.svg                                                                                                                                  100% 2644    31.0KB/s   00:00
+master.xml                                                                                                                                100%   60KB 573.3KB/s   00:00
+aap-on-azure-architecture.png                                                                                                             100%  252KB 391.2KB/s   00:00
+icon.svg                                                                                                                                  100% 2644    46.6KB/s   00:00
+master.xml                                                                                                                                100%   60KB 257.0KB/s   00:00
+aap-on-azure-architecture.png                                                                                                             100%  252KB 377.9KB/s   00:00
+dir_black.css                                                                                                                              100% 1502    23.6KB/s   00:00
+overpass_bold-web.eot                                                                                                                     100%   34KB 116.1KB/s   00:00
+```
+
 ## Resources
 
 
