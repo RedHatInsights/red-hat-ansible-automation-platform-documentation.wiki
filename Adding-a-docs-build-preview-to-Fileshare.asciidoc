@@ -19,9 +19,6 @@ The examples below show the process for copying docs to a the `public_html` dire
 
 ### Setting up a directory for your built docs in Fileshare
 
-#### Before you begin
-
-
 . Connect to the VPN
 . Use the following command connect to the Fileshare server:
 +
@@ -55,6 +52,11 @@ Navigate to the `/public_html` directory. Files and subfolders in this directory
 
 ### Copying your built docs to Fileshare
 
+- If you use bccutil to build your docs, the build is located in the `/build` directory in your title directory. 
+- If you use asciidoctor to build your docs, the built doc (`master.html`) is located in your title directory.
+
+### Copying the contents of a /build directory to Fileshare
+
 . Connect to the VPN
 . Navigate to the directory in `/titles` that contains the main `master.adoc` file for the doc that you want to build.
 +
@@ -78,6 +80,34 @@ Enter your Kerberos password.
 +
   http://file.emea.redhat.com/~ariordan/aap-on-azure-220308/tmp/en-US/html-single/
 +
+
+
+### Copying master.html to Fileshare
+
+. Connect to the VPN
+. Navigate to the directory in `/titles` that contains the the doc that you want to build.
++
+  $ cd titles/aap-on-azure
++
+. Build the docs locally. The built doc is in `master.html`.
++
+  $ ls
+  aap-on-azure attributes   master.html        docinfo.xml  images       master.adoc
++
+. Copy `master.html` to Fileshare:
++
+  $ scp -r master.html <username>@<fileshare_server>:public_html/<preview_directory>
++
+  $ scp -r master.html ariordan@file.emea.redhat.com:public_html/aap-on-azure-220308
++
+Enter your Kerberos password.
+. To view the built docs on Fileshare, open the following URL in a browser:
++
+  http://<fileshare_server>/~<username>/<preview_directory>/master.html
++
+  http://file.emea.redhat.com/~ariordan/aap-on-azure-220308/master.html
++
+
 
 
 
