@@ -2,6 +2,7 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Contributing-to-this-repository[Contributing to this repository]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Create-and-edit-content[Create and edit content]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Adding-a-docs-build-preview-to-Fileshare[Adding a docs build preview to Fileshare]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Creating-a-pull-request[Creating a pull request]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Documentation-style[Documentation style]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
