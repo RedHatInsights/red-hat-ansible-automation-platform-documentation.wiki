@@ -14,6 +14,7 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Creating-a-pull-request[Creating a pull request]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Backporting-commits-to-a-release-branch[Backporting commits to a release branch]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Adding-a-docs-build-preview-to-Fileshare[Adding a docs build preview to Fileshare]
 * Forking workflow
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Review-pull-requests[Reviewing pull requests]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
