@@ -19,6 +19,8 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Review-pull-requests[Reviewing pull requests]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[Fetching a pull request to your local repo]
 
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Accessing-Controller-and-Private-Automation-Hub-instances]
+
 === Git resources
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/git-rebase[git rebase]
 * git cherry-pick
