@@ -18,6 +18,8 @@
 
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Backporting-commits-to-a-release-branch[Backporting commits to a release branch]
 
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[Accessing Controller and Private Automation Hub instances]
+
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Undoing-git-missteps[Undoing git missteps]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Undo-uncommitted-changes-in-the-wrong-branch[Undo uncommitted changes in the wrong branch]
 
