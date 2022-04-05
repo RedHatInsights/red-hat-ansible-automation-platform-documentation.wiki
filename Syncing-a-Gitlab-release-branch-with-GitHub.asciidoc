@@ -8,7 +8,7 @@ The Gitlab repo is the source for the AAP customer portal docs. Therefore, befor
 
 ==== About the sync script
 
-* Andrew's sync script (requires VPN):[Synchronizing the Red Hat Ansible Automation Platform repository](https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository).
+* Andrew's sync script (requires VPN):https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[Synchronizing the Red Hat Ansible Automation Platform repository].
 * The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file. Refer to the sync script link above for instructions.
 * The script was written for a RHEL environment. To run it on a Mac, you must modify the syntax in the `if` statements.
 
