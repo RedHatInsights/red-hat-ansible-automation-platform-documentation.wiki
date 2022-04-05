@@ -1,0 +1,80 @@
+== Syncing a Gitlab release branch with Github
+
+This article describes how to copy a release branch from the AAP docs GitHub repo to the AAP docs Gitlab repo.
+
+Andrew Dahms has provided a script to automate this process.
+
+The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, make sure that the docs build correctly on the GitHub release branch.
+
+==== About the sync script
+
+* Andrew's sync script (requires VPN):[Synchronizing the Red Hat Ansible Automation Platform repository](https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository).
+* The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file. Refer to the sync script link above for instructions.
+* The script was written for a RHEL environment. To run it on a Mac, you must modify the syntax in the `if` statements.
+
+
+=== Modifying the sync script to work on a Mac
+
+```
+###################################################################
+# Migrate content from GitHub to GitLab - modified for use on a mac
+###################################################################
+
+# Changed name of function to gitlab-sync to distinguish it from Andrew's sync script
+function gitlab-sync () {
+
+# Change to a sandbox directory so you won't interfere with your existing cloned repo
+cd ~/Documents/spare
+
+    if [ -z "$1" ]
+    then
+        echo "No branch specified; exiting..."
+        return 1
+    fi
+
+# Changed the git clone command to clone only the branch that you want to port over to gitlab
+# As you're cloning the Gitlab repo, the origin remote refers to the Gitlab repo.
+    git clone -b $1 --single-branch git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git
+
+    cd red-hat-ansible-automation-platform-documentation
+
+# Changed the git remote command to only view the GitHub branch that you want to port over to gitlab
+# Create an upstream remote that points to the GitHub repository
+         git remote add -t $1 upstream git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git
+
+# Checkout gitlab/<release_branch>
+    git checkout $1
+
+# Fetch github/<release_branch>
+    git fetch upstream $1
+
+# Identify the latest commits in upstream (GitHub) and origin/downstream (Gitlab)
+    LATEST_DS=`git log --oneline -n 1 | cut -f1 -d ' '`
+    echo "Most recent downstream (Gitlab) commit: $LATEST_DS"
+    LATEST_US=`git log --oneline -n 1 upstream/${1} | cut -f1 -d ' '`
+    echo "Most recent upstream   (GitHub) commit: $LATEST_US"
+
+# This if statement syntax didn't work on a mac: if [ ${LATEST_DS} == ${LATEST_US} ]
+# Modification for mac:
+    if [[ $LATEST_DS == $LATEST_US ]]
+    then
+        echo "Already up to date; exiting..."
+        return 0
+    fi
+
+    TIMESTAMP=`date +"%m-%d-%Y %H:%M:%S"`
+# Print the timestamp on the screen
+    echo "$TIMESTAMP"
+
+# Merge the github branch (upstream) into gitlab (origin). Gitlab is currently checked out.
+    git merge upstream/$1 -m "Upstream updates from ${TIMESTAMP}."
+
+# Push to gitlab (origin)
+    git push origin $1
+
+# Delete the cloned repo
+    cd ..
+    rm -rf red-hat-ansible-automation-platform-documentation
+}
+##########################################
+```
