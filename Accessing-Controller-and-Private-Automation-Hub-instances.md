@@ -13,7 +13,7 @@ Password: documentation4l!fe
 
 ### Private Automation Hub
 
-URL: https://ec2-34-203-42-71.compute-1.amazonaws.com 
+URL: https://ec2-44-201-193-191.compute-1.amazonaws.com/
 
 Username: admin
 password: documentation4life
