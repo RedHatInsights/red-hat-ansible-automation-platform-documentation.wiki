@@ -16,7 +16,7 @@ See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-docume
 * https://docs.google.com/document/d/19c5OL40YUO2BCoA1uA5XTew5BbP8B3K9c4cFtiQcACE/edit#[Product Documentation for Red Hat Ansible Automation Platform 2.0-EA]
 * https://access.redhat.com/documentation/en-us/red_hat_ansible_automation_platform/1.2/[Product Documentation for Red Hat Ansible Automation Platform 1.2]
 
-
+* https://ccs-internal-documentation.pages.redhat.com/peer-review/book/red_hat_peer_review_guide_for_technical_documentation[Red Hat peer review guide for technical documentation]
 * https://pantheon.cee.redhat.com/#/titles/red_hat_ansible_automation_platform[Pantheon]
 * https://gitlab.cee.redhat.com/red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation[Gitlab repo for Red Hat Ansible Automation Platform documentation]
 
