@@ -4,18 +4,20 @@ This article describes how to copy a release branch from the AAP docs GitHub rep
 
 Andrew Dahms has provided a script for a function called https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync`] to automate this process.
 
-The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, make sure that the docs build correctly on the GitHub release branch.
-
 === Workflow
+
+The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, make sure that the docs build correctly on the GitHub release branch. Once you have synced the Gitlab release branch with GitHub, make sure that the docs build correctly on the Gitlab release branch.
+
+. Connect to the VPN.
 . View the most recent commits for the release branch on both Gitlab (`gitlab` remote) and GitHub (`upstream` remote), either on a browser or by typing the following commands:
 +
   $ git fetch upstream && git log --oneline -n 2 upstream/<release_branch>
   $ git fetch gitlab && git log --oneline -n 5 gitlab/<release_branch>
 +
-You will need the commit SHAs for the most recent commits in GitHub and Gitlab.
+You will need the commit SHAs for the most recent commits in GitHub and Gitlab in the next step.
 . List the files that have been changed in the new commits in GitHub that haven't been ported to Gitlab:
 +
-  $ git diff --name-only <GitHub commit SHA>..<Gitlab commit SHA>
+  $ git diff --name-only <most_recent_GitHub_commit_SHA>..<most_recent_Gitlab_commit_SHA>
 +
 For example: 
 +
