@@ -6,29 +6,11 @@ Andrew Dahms has provided a script for a function called https://docs.engineerin
 
 If it is your first time syncing Gitlab to GitHub, follow the steps to set up the `sync` script in the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Syncing-a-Gitlab-release-branch-with-GitHub#setting-up-and-working-with-the-sync-script[Setting up and working with the `sync` script] section.
 
-===== Useful alias
-
-When you are syncing r release branches, you will check the `git log` frequently. For convenience, create an alias for this command. Add the following line to your `~/.zshrc` (mac) or `~/.bashrc` (Linux) file:
-
-  alias gl='git log --oneline -n $1'
-
-Run `source ~/.zshrc` or source `~/.bashrc` afterwards, to get the alias working.
-
-To use this alias, specify the number of commits you would like to view:
-
-  $ gl <number_of_commits> [<branch-name]
-
-For example:
-
-`$ gl 3` lists the 3 most recent commits in the current branch.            
-`$ gl 3 master` lists the 3 most recent commits in your local `master` branch.
-`$ gl 3 upstream/2.1` lists the 3 most recent commits in the `2.1` branch of the `upstream` Github repo.
-
-
-
 === Workflow
 
 The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, make sure that the docs build correctly on the GitHub release branch. Once you have synced the Gitlab release branch with GitHub, make sure that the docs build correctly on the Gitlab release branch.
+
+In this workflow, you will need to use the `git log` command. For convenience, set up an alias. Refer to  https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts#git-log-alias[`git log` alias].
 
 . Connect to the VPN.
 . View the most recent commits for the release branch on both Gitlab (`gitlab` remote) and GitHub (`upstream` remote), either on a browser or by typing the following commands:
@@ -101,6 +83,8 @@ The following example syncs the 2.1 release branch:
 * You have configured a remote repo called `gitlab` for the GitLab repo. Refer to https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository[Setting up your repository] for details.
 * You are connected to the Red Hat VPN. This is a requirement for accessing the Gitlab repo.
 * You have set up ssh authentication for Gitlab and GitHub.
+* You have maintainer privileges on the Gitlab repository. Your privileges are listed in the *max role* column in https://gitlab.cee.redhat.com/groups/ccs-internal-documentation/-/group_members[Documentation - CCS Internal
+Group members] page on Gitlab.
 
 
 ==== Setting up the `sync` script
