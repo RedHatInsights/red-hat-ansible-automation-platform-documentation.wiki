@@ -45,7 +45,7 @@ For example:
   git checkout -b check-github-build upstream/<release_branch>
 +
 .. Build the titles affected by the changed files and check that the output looks OK.
-. Run the `sync` script to copy the new commits from GitHub to Gitlab.
+. Navigate to your `sandbox` directory and run the `sync` script to copy the new commits from GitHub to Gitlab.
 +
   $ sync <release_branch_name>
 +
