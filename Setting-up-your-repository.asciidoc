@@ -39,7 +39,7 @@ If the command fails, be sure that you have link:https://docs.github.com/en/gith
 . If you need to interact with the AAP Gitlab repository, configure a remote repository called `gitlab`:
 +
   $ git remote add gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git
-+
+
 
 === Verification
 
