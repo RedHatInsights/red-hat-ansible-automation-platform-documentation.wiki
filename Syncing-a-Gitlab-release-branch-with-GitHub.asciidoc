@@ -4,11 +4,27 @@ This article describes how to copy a release branch from the AAP docs GitHub rep
 
 Andrew Dahms has provided a script for a function called https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync`] to automate this process.
 
-If it is your first time syncing Gitlab to GitHub, follow the steps to set up the `sync` script in the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Syncing-a-Gitlab-release-branch-with-GitHub#synchronizing-the-gitlab-aap-repository[Synchronizing the Gitlab AAP repository] section.
+If it is your first time syncing Gitlab to GitHub, follow the steps to set up the `sync` script in the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Syncing-a-Gitlab-release-branch-with-GitHub#setting-up-and-working-with-the-sync-script[Setting up and working with the `sync` script] section.
+
+===== Useful alias
+
+When you are syncing r release branches, you will check the `git log` frequently. For convenience, create an alias for this command. Add the following line to your `~/.zshrc` (mac) or `~/.bashrc` (Linux) file:
+
+  alias gl='git log --oneline -n $1'
+
+Run `source ~/.zshrc` or source `~/.bashrc` afterwards, to get the alias working.
+
+To use this alias, specify the number of commits you would like to view:
+
+  $ gl <number_of_commits> [<branch-name]
+
+For example:
+
+`$ gl 3` lists the 3 most recent commits in the current branch.            
+`$ gl 3 master` lists the 3 most recent commits in your local `master` branch.
+`$ gl 3 upstream/2.1` lists the 3 most recent commits in the `2.1` branch of the `upstream` Github repo.
 
 
-* Configure an alias called `gl` for `git log –oneline -n` in your `~/zshrc` or `~/.bashrc` file. This is not a requirement, but it 
-will save you time.
 
 === Workflow
 
