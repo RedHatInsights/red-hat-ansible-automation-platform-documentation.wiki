@@ -1,3 +1,5 @@
+= Aliases and shortcuts
+
 ===== `git log` alias
 
 When you are backporting commits or syncing release branches, you will check the `git log` frequently. 
