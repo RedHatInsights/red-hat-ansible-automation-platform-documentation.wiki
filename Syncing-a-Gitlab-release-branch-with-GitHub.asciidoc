@@ -4,6 +4,8 @@ This article describes how to copy a release branch from the AAP docs GitHub rep
 
 Andrew Dahms has provided a script for a function called https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync`] to automate this process.
 
+If it is your first time syncing Gitlab to GitHub, follow the steps in the 
+
 === Workflow
 
 The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, make sure that the docs build correctly on the GitHub release branch. Once you have synced the Gitlab release branch with GitHub, make sure that the docs build correctly on the Gitlab release branch.
@@ -37,6 +39,13 @@ For example:
 +
 .. Build the titles affected by the changed files and check that the output looks OK.
 . Run the `sync` script to copy the new commits from GitHub to Gitlab.
++
+  $ sync <release_branch_name>
++
+The following example syncs the 2.1 release branch: 
++
+  $ sync 2.1
++
 . To verify that the `sync` script executed successfully, view the most recent commits on the Gitlab UI. Alternatively, run the following command:
 +
   git fetch gitlab && git log --oneline -n 5 gitlab/<release_branch>
@@ -53,13 +62,13 @@ For example:
 +
 . If the `sync` script failed and the commits have not been copied to Gitlab, post a message in the `aap-product-docs` Slack channel.
 
+== Synchronizing the Gitlab AAP repository
+
 === About the `sync` script
 
 * Andrew's `sync` script (requires VPN): https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[Synchronizing the Red Hat Ansible Automation Platform repository].
 * The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file. Refer to the `sync` script link above for instructions.
 * The script was written for a RHEL environment. To run it on a Mac, you must modify the `if` statement syntax.
-
-
 
 === Using the `sync` script
 
