@@ -18,6 +18,11 @@ In this workflow, you will need to use the `git log` command. For convenience, s
   $ git fetch upstream && git log --oneline -n 2 upstream/<release_branch>
   $ git fetch gitlab && git log --oneline -n 5 gitlab/<release_branch>
 +
+If you have set up the `gl` alias, these commands can be shortened as follows:
++
+  $ git fetch upstream && gl 2 upstream/<release_branch>
+  $ git fetch gitlab && gl 5 gitlab/<release_branch>
++
 You will need the commit SHAs for the most recent commits in GitHub and Gitlab in the next step.
 . List the files that have been changed in the new commits in GitHub that haven't been ported to Gitlab:
 +
