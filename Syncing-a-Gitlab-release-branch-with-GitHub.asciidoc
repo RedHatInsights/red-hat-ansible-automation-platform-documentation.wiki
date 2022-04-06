@@ -4,7 +4,11 @@ This article describes how to copy a release branch from the AAP docs GitHub rep
 
 Andrew Dahms has provided a script for a function called https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync`] to automate this process.
 
-If it is your first time syncing Gitlab to GitHub, follow the steps in the 
+If it is your first time syncing Gitlab to GitHub, follow the steps to set up the `sync` script in the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Syncing-a-Gitlab-release-branch-with-GitHub#synchronizing-the-gitlab-aap-repository[Synchronizing the Gitlab AAP repository] section.
+
+
+* Configure an alias called `gl` for `git log –oneline -n` in your `~/zshrc` or `~/.bashrc` file. This is not a requirement, but it 
+will save you time.
 
 === Workflow
 
@@ -62,12 +66,10 @@ The following example syncs the 2.1 release branch:
 +
 . If the `sync` script failed and the commits have not been copied to Gitlab, post a message in the `aap-product-docs` Slack channel.
 
-== Synchronizing the Gitlab AAP repository
-
-=== About the `sync` script
+== Setting up and working with the `sync` script
 
 * Andrew's `sync` script (requires VPN): https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[Synchronizing the Red Hat Ansible Automation Platform repository].
-* The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file. Refer to the `sync` script link above for instructions.
+* The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file.
 * The script was written for a RHEL environment. To run it on a Mac, you must modify the `if` statement syntax.
 
 === Using the `sync` script
@@ -84,9 +86,6 @@ The following example syncs the 2.1 release branch:
 * You are connected to the Red Hat VPN. This is a requirement for accessing the Gitlab repo.
 * You have set up ssh authentication for Gitlab and GitHub.
 
-===== Optional but useful alias
-* Configure an alias called `gl` for `git log –oneline -n` in your `~/zshrc` or `~/.bashrc` file. This is not a requirement, but it 
-will save you time.
 
 ==== Setting up the `sync` script
 
