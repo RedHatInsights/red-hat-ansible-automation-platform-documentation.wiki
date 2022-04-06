@@ -2,29 +2,55 @@
 
 This article describes how to copy a release branch from the AAP docs GitHub repo to the AAP docs Gitlab repo.
 
-Andrew Dahms has provided a script to automate this process.
+Andrew Dahms has provided a script for a function called https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync`] to automate this process.
 
 The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, make sure that the docs build correctly on the GitHub release branch.
 
-==== About the sync script
+=== About the `sync` script
 
-* Andrew's sync script (requires VPN):https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[Synchronizing the Red Hat Ansible Automation Platform repository].
-* The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file. Refer to the sync script link above for instructions.
-* The script was written for a RHEL environment. To run it on a Mac, you must modify the syntax in the `if` statements.
+* Andrew's `sync` script (requires VPN): https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[Synchronizing the Red Hat Ansible Automation Platform repository].
+* The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file. Refer to the `sync` script link above for instructions.
+* The script was written for a RHEL environment. To run it on a Mac, you must modify the `if` statement syntax.
+
+=== Using the `sync` script
+
+==== Before you begin
+
+* The `sync` script clones a copy of the AAP Gitlab repo, and deletes it after merging changes into the Gitlab repo. 
+* Do not run the `sync` script from within your local repo, or from the parent directory of your repo.
+* It is useful to create a "sandbox" directory on your machine and run the `sync` script from there.
+
+==== Setting up the `sync` script
+
+===== Linux users
+Follow the procedure on the https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync` script page] to copy the script to your ~/.bashrc file.
+
+===== Mac users
+Use the modified script, but follow the procedure on the https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync` script page] to add the modified script to your `~/.zshrc` file.
+
+==== Running the `sync` script
+
+. Run the following command
++
+  sync <release_branch_name>
++
+The following example syncs the 2.1 release branch: 
++
+  sync 2.1
 
 
-=== Modifying the sync script to work on a Mac
+=== Modified sync script that works on a Mac
 
 ```
 ###################################################################
 # Migrate content from GitHub to GitLab - modified for use on a mac
 ###################################################################
 
-# Changed name of function to gitlab-sync to distinguish it from Andrew's sync script
-function gitlab-sync () {
+function sync () {
 
-# Change to a sandbox directory so you won't interfere with your existing cloned repo
-cd ~/Documents/spare
+# Navigate to a sandbox directory so you won't interfere with your existing cloned repo
+# Modify this line to navigate to your own sandbox directory
+cd ~/Documents/sandbox
 
     if [ -z "$1" ]
     then
