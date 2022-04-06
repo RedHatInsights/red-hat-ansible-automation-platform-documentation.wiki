@@ -47,9 +47,9 @@ For example:
 + 
 . If the builds ran successfully, you can delete the branches that you checked out:
 +
-$ git checkout master
-$ git branch -D check-github-build
-$ git branch -D check-gitlab-build
+  $ git checkout master
+  $ git branch -D check-github-build
+  $ git branch -D check-gitlab-build
 +
 . If the `sync` script failed and the commits have not been copied to Gitlab, post a message in the `aap-product-docs` Slack channel.
 
