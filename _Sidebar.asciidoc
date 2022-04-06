@@ -23,6 +23,7 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[Accessing Controller and Private Automation Hub instances]
 
 === Git resources
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts[Aliases and shortcuts]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/git-rebase[git rebase]
 * git cherry-pick
 * List open pull requests
