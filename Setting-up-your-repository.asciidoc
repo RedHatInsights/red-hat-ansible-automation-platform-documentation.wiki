@@ -5,6 +5,13 @@ Before you begin:
 * You must have a GitHub account.
 * You must have link:https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account[set up an SSH key for your GitHub account].
 
+If you also want to interact with the AAP Gitlab repository, these extra prerequisites apply:
+* You must be connected to the VPN
+* You must be a member of the https://gitlab.cee.redhat.com/groups/ccs-internal-documentation/-/group_members[Documentation - CCS Internal] group in Gitlab
+* You must be able to open the Gitlab repo in a browser: https://gitlab.cee.redhat.com/red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation
+* You must have link:https://docs.gitlab.com/ee/user/ssh.html[set up an SSH key for your GitHub account].
+
+
 === Setting up your copy of the repository 
 
 . Fork the upstream repository to create a copy in your own GutHub account.
@@ -25,9 +32,13 @@ If the command fails, be sure that you have link:https://docs.github.com/en/gith
 . In a terminal, navigate to the `red-hat-ansible-automation-platform-documentation` directory.
 
 . Set the upstream remote repository. This configures a connection labeled `upstream` between your local cloned repository and the remote upstream repository on GitHub.
-
++
   $ git remote add -f upstream git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git
-
++
+. If you need to interact with the AAP Gitlab repository, configure a remote repository called `gitlab`:
++
+  $ git remote add gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git
++
 
 === Verification
 
@@ -35,10 +46,14 @@ Check that you have correctly configured your connections to the remote git repo
 
 ----
 $ git remote -v
-origin	git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git (fetch)
-origin	git@github.com:<your_github_username>/red-hat-ansible-automation-platform-documentation.git (push)
+$ git remote -v
+gitlab	git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (fetch)
+gitlab	git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (push)
+origin	git@github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git (fetch)
+origin	git@github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git (push)
 upstream	git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git (fetch)
 upstream	git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git (push)
+
 ----
 
 To verify that you can access the git remotes, fetch the latest updates from upstream, and view the latest commits in the remotes.
@@ -52,4 +67,9 @@ f34322a First draft of operator install procedures (#154)
 $ git log --oneline -n 2 origin/master
 7c3291d (HEAD -> master, upstream/master, origin/master, origin/HEAD) Update roles and collections content in dev guide  (#142)
 f34322a First draft of operator install procedures (#154)
+
+$ git log --oneline -n 2 gitlab/2.1
+0329655 (upstream/2.1, gitlab/2.1) AAP-2029: Fixed sentences (#291)
+0a93b45 AAP-2328 Configuring external database for hub/controller on a AAP operator (#288) (#289)
+be3d6ec AAP-2853 Update Providing feedback info (#285) (#286)
 ----
