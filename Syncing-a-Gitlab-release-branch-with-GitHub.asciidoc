@@ -6,6 +6,45 @@ Andrew Dahms has provided a script for a function called https://docs.engineerin
 
 The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, make sure that the docs build correctly on the GitHub release branch.
 
+=== Workflow
+. View the most recent commits for the release branch on both Gitlab (`gitlab` remote) and GitHub (`upstream` remote), either on a browser or by typing the following commands:
++
+  $ git fetch upstream && git log --oneline -n 2 upstream/<release_branch>
+  $ git fetch gitlab && git log --oneline -n 5 gitlab/<release_branch>
++
+You will need the commit SHAs for the most recent commits in GitHub and Gitlab.
+. List the files that have been changed in the new commits in GitHub that haven't been ported to Gitlab:
++
+  $ git diff --name-only <GitHub commit SHA>..<Gitlab commit SHA>
++
+For example: 
++
+  $ git diff --name-only 0a93b45..be3d6e
+  downstream/assemblies/platform/assembly-install-aap-operator.adoc
+  downstream/assemblies/platform/assembly-installing-controller-operator.adoc
+  downstream/assemblies/platform/assembly-installing-hub-operator.adoc
+  downstream/modules/platform/proc-install-aap-operator.adoc
+  downstream/modules/platform/proc-operator-external-db-controller.adoc
+  downstream/modules/platform/proc-operator-external-db-hub.adoc
+  downstream/titles/aap-operator-installation/master.adoc
++
+. Verify that the titles affected by the changed files build successfully. 
+.. Fetch a copy of the release branch from GitHub (`upstream/<release_branch>`).
++
+  git checkout -b check-github-build upstream/<release_branch>
++
+.. Build the titles affected by the changed files and check that the output looks OK.
+. Run the `sync` script to copy the new commits from GitHub to Gitlab.
+. To verify that the `sync` script executed successfully, view the most recent commits on the Gitlab UI. Alternatively, run the following command:
++
+  git fetch gitlab && git log --oneline -n 5 gitlab/<release_branch>
++
+. If the `sync` script copied the commits to Gitlab, fetch the release branch from Gitlab and build the affected titles again.
++
+  git checkout -b check-gitlab-build gitlab/<release_branch>
++ 
+. If the `sync` script failed and the commits have not been copied to Gitlab, post a message in the `aap-product-docs` Slack channel.
+
 === About the `sync` script
 
 * Andrew's `sync` script (requires VPN): https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[Synchronizing the Red Hat Ansible Automation Platform repository].
@@ -26,7 +65,7 @@ The Gitlab repo is the source for the AAP customer portal docs. Therefore, befor
 Follow the procedure on the https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync` script page] to copy the script to your ~/.bashrc file.
 
 ===== Mac users
-Use the modified script, but follow the procedure on the https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync` script page] to add the modified script to your `~/.zshrc` file.
+Use the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Syncing-a-Gitlab-release-branch-with-GitHub#modified-sync-script-that-works-on-a-mac[modified script that works on a Mac], but follow the procedure on the https://docs.engineering.redhat.com/pages/viewpage.action?spaceKey=CCSTOOLS&title=Synchronizing+the+Red+Hat+Ansible+Automation+Platform+repository[`sync` script page] to add the modified script to your `~/.zshrc` file.
 
 ==== Running the `sync` script
 
