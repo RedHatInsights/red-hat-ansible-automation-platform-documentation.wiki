@@ -16,6 +16,6 @@ To use this alias, specify the number of commits you would like to view:
 
 For example:
 
-`$ gl 3` lists the 3 most recent commits in the current branch.            
-`$ gl 3 master` lists the 3 most recent commits in your local `master` branch.
-`$ gl 3 upstream/2.1` lists the 3 most recent commits in the `2.1` branch of the `upstream` Github repo.
+* `$ gl 3` lists the 3 most recent commits in the current branch.            
+* `$ gl 3 master` lists the 3 most recent commits in your local `master` branch.
+* `$ gl 3 upstream/2.1` lists the 3 most recent commits in the `2.1` branch of the `upstream` Github repo.
