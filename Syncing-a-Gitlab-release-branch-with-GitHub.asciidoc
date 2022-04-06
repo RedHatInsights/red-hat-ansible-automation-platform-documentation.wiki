@@ -31,7 +31,7 @@ For example:
   downstream/titles/aap-operator-installation/master.adoc
 +
 . Verify that the titles affected by the changed files build successfully. 
-.. Fetch a copy of the release branch from GitHub (`upstream/<release_branch>`).
+.. Checkout a copy of the release branch from GitHub (`upstream/<release_branch>`).
 +
   git checkout -b check-github-build upstream/<release_branch>
 +
@@ -45,6 +45,12 @@ For example:
 +
   git checkout -b check-gitlab-build gitlab/<release_branch>
 + 
+. If the builds ran successfully, you can delete the branches that you checked out:
++
+$ git checkout master
+$ git branch -D check-github-build
+$ git branch -D check-gitlab-build
++
 . If the `sync` script failed and the commits have not been copied to Gitlab, post a message in the `aap-product-docs` Slack channel.
 
 === About the `sync` script
@@ -53,6 +59,8 @@ For example:
 * The script is a function that you must add to your `~/.bashrc` or `~/.zshrc` file. Refer to the `sync` script link above for instructions.
 * The script was written for a RHEL environment. To run it on a Mac, you must modify the `if` statement syntax.
 
+
+
 === Using the `sync` script
 
 ==== Before you begin
@@ -60,6 +68,16 @@ For example:
 * The `sync` script clones a copy of the AAP Gitlab repo, and deletes it after merging changes into the Gitlab repo. 
 * Do not run the `sync` script from within your local repo, or from the parent directory of your repo.
 * It is useful to create a "sandbox" directory on your machine and run the `sync` script from there.
+
+=== Prerequisites for interacting with the AAP Gitlab and GitHub repositories
+
+* You have configured a remote repo called `gitlab` for the GitLab repo. Refer to https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository[Setting up your repository] for details.
+* You are connected to the Red Hat VPN. This is a requirement for accessing the Gitlab repo.
+* You have set up ssh authentication for Gitlab and GitHub.
+
+===== Optional but useful alias
+* Configure an alias called `gl` for `git log –oneline -n` in your `~/zshrc` or `~/.bashrc` file. This is not a requirement, but it 
+will save you time.
 
 ==== Setting up the `sync` script
 
