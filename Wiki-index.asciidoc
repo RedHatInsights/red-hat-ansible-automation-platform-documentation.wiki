@@ -1,4 +1,5 @@
 * Wiki landing page: https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki[Red Hat Ansible Automation Platform Documentation wiki]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts[Aliases and shortcuts]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Building-documents[Building documents]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Contributing-to-this-repository[Contributing to this repository]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Create-and-edit-content[Create and edit content]
@@ -18,6 +19,7 @@
 
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Backporting-commits-to-a-release-branch[Backporting commits to a release branch]
 
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Syncing-a-Gitlab-release-branch-with-GitHub[Syncing a Gitlab release branch with GitHub]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[Accessing Controller and Private Automation Hub instances]
 
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Undoing-git-missteps[Undoing git missteps]
