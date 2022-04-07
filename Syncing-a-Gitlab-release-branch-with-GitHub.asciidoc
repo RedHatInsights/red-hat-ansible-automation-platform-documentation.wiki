@@ -10,7 +10,7 @@ If it is your first time syncing Gitlab to GitHub, follow the steps to set up th
 
 The Gitlab repo is the source for the AAP customer portal docs. Therefore, before you sync a release branch to Gitlab, checkout a local copy of the GitHub release branch and make sure that the docs build correctly. Once you have synced the Gitlab release branch with GitHub, checkout a local copy of the Gitlab release branch and make sure that the docs build correctly.
 
-In this workflow, you will need to use the `git log` command. For convenience, set up an alias. Refer to  https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts#git-log-alias[`git log` alias].
+In this workflow, you will need to use the `git log` command. For convenience, set up an alias. Refer to the https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts#git-log-alias[`git log` alias] wiki article.
 
 . Connect to the VPN.
 . View the most recent commits for the release branch on both Gitlab (`gitlab` remote) and GitHub (`upstream` remote), either on a browser or by typing the following commands:
