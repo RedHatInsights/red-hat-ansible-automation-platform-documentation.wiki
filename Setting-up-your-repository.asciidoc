@@ -47,7 +47,6 @@ Check that you have correctly configured your connections to the remote git repo
 
 ----
 $ git remote -v
-$ git remote -v
 gitlab	git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (fetch)
 gitlab	git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (push)
 origin	git@github.com:ariordan-redhat/red-hat-ansible-automation-platform-documentation.git (fetch)
