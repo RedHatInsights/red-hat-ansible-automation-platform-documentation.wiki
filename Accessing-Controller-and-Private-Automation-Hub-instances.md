@@ -5,7 +5,7 @@ Use the credentials below to log in to Automation Controller and Private Automat
 
 ### Automation Controller: 
 
-URL: https://ec2-44-202-10-151.compute-1.amazonaws.com 
+URL: https://ec2-3-95-153-180.compute-1.amazonaws.com/ 
 
 Username: admin
 Password: documentation4l!fe
@@ -13,7 +13,7 @@ Password: documentation4l!fe
 
 ### Private Automation Hub
 
-URL: https://ec2-44-201-193-191.compute-1.amazonaws.com/
+URL: https://ec2-52-90-5-203.compute-1.amazonaws.com/
 
 Username: admin
 password: documentation4life
