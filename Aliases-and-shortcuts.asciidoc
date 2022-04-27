@@ -47,7 +47,7 @@ $ aap-search con-SM-standalone-contr-ext-database.adoc
 ./platform/assembly-planning-installation.adoc
 -----
 
-Running the same from the `/titles` directory shows all the titles that include assemblies that include the module. There is some duplication here, as several titles include same assembly. The output is useful, however, as it shows which titles are affected.
+Running the same command from the `/titles` directory shows all the titles that include assemblies that include the module. There is some duplication here, as several titles include same assembly. The output is useful, however, as it shows which titles are affected.
 
 -----
 ➜ git:(master) ~~/downstream/titles/~~
