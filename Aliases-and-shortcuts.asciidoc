@@ -39,10 +39,33 @@ The only necessary line is the one that is not a comment. However, it is useful 
 
 Run `source ~/.zshrc` or `source ~/.bashrc` after you save and quit the file.
 
-The following example calls the `aap-search` function to list the assemblies that include `con-SM-standalone-contr-ext-database.adoc`:
+The following example calls the `aap-search` function to list the assemblies in the __Installation guide__ that include `con-SM-standalone-contr-ext-database.adoc`:
 
 -----
 ➜  git:(master) ~~/titles/aap-installation-guide/~~
 $ aap-search con-SM-standalone-contr-ext-database.adoc
 ./platform/assembly-planning-installation.adoc
 -----
+
+Running the same from the `/titles` directory shows all the titles that include assemblies that include the module. There is some duplication here, as several titles include same assembly. The output is useful, however, as it shows which titles are affected.
+
+-----
+➜ git:(master) ~~/downstream/titles/~~
+$ aap-search con-SM-standalone-contr-ext-database.adoc
+./upgrade/platform/assembly-planning-installation.adoc
+./aap-operator-installation/platform/assembly-planning-installation.adoc
+./aap-installation-guide/platform/assembly-planning-installation.adoc
+./automation-mesh/platform/assembly-planning-installation.adoc
+./catalog/onboarding/assemblies/platform/assembly-planning-installation.adoc
+
+==== About the function
+
+- The `-L` flag in the `find` command enables a search in symlinks.
+- The `-l` flag in the `grep` command prints the filenames that contain matches.
+- Within the function, `$1` refers to the first argument that you passed when you ran the function. `$1` refers to `con-SM-standalone-contr-ext-database.adoc` when you run the following command:
++
+  $ aap-search con-SM-standalone-contr-ext-database.adoc
++
+In the following command, `$1` refers to `assembly-planning-installation.adoc`:
++
+  $ aap-search assembly-planning-installation.adoc
