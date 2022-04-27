@@ -57,12 +57,15 @@ $ aap-search con-SM-standalone-contr-ext-database.adoc
 ./aap-installation-guide/platform/assembly-planning-installation.adoc
 ./automation-mesh/platform/assembly-planning-installation.adoc
 ./catalog/onboarding/assemblies/platform/assembly-planning-installation.adoc
+-----
 
 ==== About the function
 
 - The `-L` flag in the `find` command enables a search in symlinks.
 - The `-l` flag in the `grep` command prints the filenames that contain matches.
-- Within the function, `$1` refers to the first argument that you passed when you ran the function. `$1` refers to `con-SM-standalone-contr-ext-database.adoc` when you run the following command:
+- Within the function, `$1` refers to the first argument that you passed when you ran the function. 
++
+`$1` refers to `con-SM-standalone-contr-ext-database.adoc` when you run the following command:
 +
   $ aap-search con-SM-standalone-contr-ext-database.adoc
 +
