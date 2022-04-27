@@ -19,3 +19,22 @@ For example:
 * `$ gl 3` lists the 3 most recent commits in the current branch.            
 * `$ gl 3 master` lists the 3 most recent commits in your local `master` branch.
 * `$ gl 3 upstream/2.1` lists the 3 most recent commits in the `2.1` branch of the `upstream` Github repo.
+
+==== Function to search where an assembly or module is used
+
+Add the following lines to your `~/.bashrc` or `~/.zshrc` file: 
+
+-----
+# aap-search function lists the names of assemblies where a module is used.
+# in /titles dir, run aap-search <module_name>.adoc
+# Alternatively, run it in /assemblies dir to list assemblies where a module is used.
+# Run it from the command line as follows:
+# aap-search <module_name.adoc>
+# You can also run this in /titles to list where assemblies are used
+# aap-search <assembly_name.adoc>
+aap-search() { find -L . -name "*.adoc" -exec grep -l "$1" {} + ; }
+-----
+
+The only necessary line is the one that is not a comment. However, it is useful to include the instructions with the function.
+
+Run `source ~/.zshrc` or `source ~/.bashrc` after you save and quit the file.
