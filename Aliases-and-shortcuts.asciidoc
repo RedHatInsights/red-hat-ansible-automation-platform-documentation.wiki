@@ -38,3 +38,11 @@ aap-search() { find -L . -name "*.adoc" -exec grep -l "$1" {} + ; }
 The only necessary line is the one that is not a comment. However, it is useful to include the instructions with the function.
 
 Run `source ~/.zshrc` or `source ~/.bashrc` after you save and quit the file.
+
+The following example calls the `aap-search` function to list the assemblies that include `con-SM-standalone-contr-ext-database.adoc`:
+
+-----
+➜  git:(master) ~~/titles/aap-installation-guide/~~
+$ aap-search con-SM-standalone-contr-ext-database.adoc
+./platform/assembly-planning-installation.adoc
+-----
