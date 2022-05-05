@@ -8,9 +8,16 @@ This article describes how to do the following:
 
 ### Your Fileshare instance
 
-When you are allocated a Fileshare instance, IT allocates space on a server to you. 
+To request a Fileshare instance, create a ticket in https://redhat.service-now.com/[service-now]. For an example, see this https://redhat.service-now.com/help?id=rh_ticket&table=sc_req_item&sys_id=23c2314f1b3870104cec766dcc4bcb8a[ticket].
 
-- `<fileshare_server>` refers to the server where your Fileshare instance is, for example `file.emea.redhat.com` or `file.rdu.redhat.com`.
+When you are allocated a Fileshare instance, IT allocates space on a server to you and updates your ticket with a message indicating the Fileshare server (host) where your instance is located:
+```
+  Your homedir at file.emea host is created
+```
+
+Your Fileshare space is located in <username>@<fileshare server>:
+
+- `<fileshare_server>` refers to the server where your Fileshare instance is, for example `file.rdu.redhat.com`. In the example service-now message above, the fileshare server is `file.emea.redhat.com`.
 - `<username>` is your Kerberos ID, for example `ariordan` or `lmodemal`.
 
 
