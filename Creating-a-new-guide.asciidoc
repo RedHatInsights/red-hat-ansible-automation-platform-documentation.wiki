@@ -12,7 +12,7 @@ Create symlinks so that it's easy to include modules and assemblies in a book:
 
 - [ ] In `/assemblies/aap-on-clouds`, create a symlink to the module directory (`/modules/aap-on-clouds`)
 - [ ] In `/titles/aap-on-clouds`, create a symlink to the assembly directory (`/assemblies/aap-on-clouds`)
-- [ ] in `/titles/aap-on-clouds`, create a symlink to the attributes file (`/attributes/attributes.adoc`)
+- [ ] in `/titles/aap-on-clouds`, create a symlink to the attributes directory (`/attributes`)
 - [ ] in `/titles/aap-on-clouds`, create a symlink to the images directory (`~/<path_to_your_repo>/downstream/images`)
 
 
