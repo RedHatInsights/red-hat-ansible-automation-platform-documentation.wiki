@@ -15,7 +15,7 @@ When you are allocated a Fileshare instance, IT allocates space on a server to y
   Your homedir at file.emea host is created
 ```
 
-Your Fileshare space is located in `<username>@<fileshare server>`:
+Your Fileshare space is located in `<username>@<fileshare_server>`:
 
 - `<fileshare_server>` refers to the server where your Fileshare instance is, for example `file.rdu.redhat.com`. In the example service-now message above, the fileshare server is `file.emea.redhat.com`.
 - `<username>` is your Kerberos ID, for example `ariordan` or `lmodemal`.
