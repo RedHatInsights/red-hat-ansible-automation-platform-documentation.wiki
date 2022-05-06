@@ -4,21 +4,21 @@ This checklist helps you remember the files, directories, and symbolic links you
 
 Create directories in the repo:
 
-- [ ] Create a directory for the main book:  `/titles/aap-on-clouds`
-- [ ] Create a directory for the assemblies: /`assemblies/aap-on-clouds`
-- [ ] Create a directory for the modules: `/modules-aap-on-clouds`
+- [ ] Create a directory for the main book:  `/titles/aap-on-azure`
+- [ ] Create a directory for the assemblies: /`assemblies/aap-on-azure`
+- [ ] Create a directory for the modules: `/modules-aap-on-azure`
 
 Create symlinks so that it's easy to include modules and assemblies in a book:
 
-- [ ] In `/assemblies/aap-on-clouds`, create a symlink to the module directory (`/modules/aap-on-clouds`)
-- [ ] In `/titles/aap-on-clouds`, create a symlink to the assembly directory (`/assemblies/aap-on-clouds`)
-- [ ] in `/titles/aap-on-clouds`, create a symlink to the attributes directory (`/attributes`)
-- [ ] in `/titles/aap-on-clouds`, create a symlink to the images directory (`~/<path_to_your_repo>/downstream/images`)
+- [ ] In `/assemblies/aap-on-azure`, create a symlink to the module directory (`/modules/aap-on-azure`)
+- [ ] In `/titles/aap-on-azure`, create a symlink to the assembly directory (`/assemblies/aap-on-azure`)
+- [ ] in `/titles/aap-on-azure`, create a symlink to the attributes directory (`/attributes`)
+- [ ] in `/titles/aap-on-azure`, create a symlink to the images directory (`~/<path_to_your_repo>/downstream/images`)
 
 
 Add content:
 
-- [ ] Add the Ansible on Clouds aliases to /attributes/attributes.adoc
+- [ ] Add new Ansible on Azure aliases to /attributes/attributes.adoc
 - [ ] Create `titles/master.adoc`
 - [ ] Create `titles/docinfo.xml`
 - [ ] Create an assembly and a couple of modules. Use the `include` statement to include them in the guide.
@@ -28,28 +28,38 @@ Add content:
 Example of adding a symlink:
 
 ```
-➜  /titles/aap-on-clouds/
+# Navigate to assemblies/aap-on-azure dir. Create symlink to modules dir:
+$ ln -s ../../modules/aap-on-azure/aap-on-azure
+
+# Navigate to titles/aap-on-azure dir. 
+# Create symlinks to /assemblies, /attributes, and /images directories : 
+$ ln -s ../../assemblies/aap-on-azure ./aap-on-azure
 $ ln -s ../../attributes ./attributes
+$ ln -s ../../images ./images
 ```
 
-The title/aap-on-clouds directory structure after these changes:
+The title/aap-on-azure directory structure after these changes:
 
 ```
-➜  /titles/aap-on-clouds/
+➜  /titles/aap-on-azure/
 $ tree -l .
 .
-├── aap-on-clouds -> ../../assemblies/aap-on-clouds
-│   ├── aap-on-clouds -> ../../modules/aap-on-clouds
-│   │   ├── con-about-aap-on-clouds.adoc
-│   │   └── con-why-aap-on-clouds.adoc
-│   └── assembly-intro-to-aap-on-cloud.adoc
+├── aap-on-azure -> ../../assemblies/aap-on-azure
+│   ├── aap-on-azure -> ../../modules/aap-on-azure
+│   │   ├── con-about-aap-on-azure.adoc
+│   │   └── con-why-aap-on-azure.adoc
+│   └── assembly-intro-to-aap-on-azure.adoc
 ├── attributes -> ../../attributes
 │   └── attributes.adoc
 ├── docinfo.xml
 └── master.adoc
+├── images -> ../../images
+│   ├── aap-on-azure-architecture.png
+│   ├── <# Snipped list of image files for clarity>
+│   └── security-lab-environment.png
 ```
 
-#### Example: Creating the Ansible on Clouds guide
+#### Example: Creating the Ansible on Azure guide
 
 * [PR#222](https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/pull/222) shows the new files and directories
 * [AAP-1668](https://issues.redhat.com/browse/AAP-1668) is the Jira issue for this work.
