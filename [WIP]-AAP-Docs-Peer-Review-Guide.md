@@ -1,1 +1,1 @@
-Use this guide to help you navigate through the peer-reviewing process on the AAP Docs team.
+Use this guide as a resource for peer-reviewing on AAP Docs team.
