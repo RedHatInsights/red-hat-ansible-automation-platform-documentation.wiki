@@ -85,7 +85,15 @@ The following example syncs the 2.1 release branch:
 
 === Prerequisites for interacting with the AAP Gitlab and GitHub repositories
 
-* In the GitHub repo, you have configured a git remote called `gitlab` that points to the GitLab repo. This git remote is required so that you can fetch and build the synced branch from Gitlab after you have run the script; it is not a requirement for executing the `sync` script. Step 6 of https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository#setting-up-your-copy-of-the-repository[Setting up your copy of the repository] describes how to set up the git remote.
+* In the GitHub repo, you have configured a git remote called `gitlab` that points to the GitLab repo. This git remote is required so that you can fetch and build the synced branch from Gitlab after you have run the script; it is not a requirement for executing the `sync` script.
++
+To check whether you have set up a Gitlab remote, run the `git remote -v` command from your local GitHub repo to list your remotes. The following example shows the part of the output that you see if you have configured the `gitlab` remote.
++
+  $ git remote -v
+  gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (fetch)
+  gitlab git@gitlab.cee.redhat.com:red-hat-cloud-services-software-documentation/red-hat-ansible-automation-platform-documentation.git (push)
++
+Step 6 of https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository#setting-up-your-copy-of-the-repository[Setting up your copy of the repository] describes how to set up a git remote that points to the Gitlab repo.
 * You are connected to the Red Hat VPN. This is a requirement for accessing the Gitlab repo.
 * You have set up ssh authentication for Gitlab and GitHub.
 * You have maintainer privileges on the Gitlab repository. Your privileges are listed in the *max role* column in https://gitlab.cee.redhat.com/groups/ccs-internal-documentation/-/group_members[Documentation - CCS Internal
