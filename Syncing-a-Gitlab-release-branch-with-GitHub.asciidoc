@@ -85,7 +85,7 @@ The following example syncs the 2.1 release branch:
 
 === Prerequisites for interacting with the AAP Gitlab and GitHub repositories
 
-* You have configured a remote repo called `gitlab` for the GitLab repo. Refer to https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository[Setting up your repository] for details.
+* In the GitHub repo, you have configured a git remote called `gitlab` that points to the GitLab repo. Refer to https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository[Setting up your repository] for details. This git remote is required so that you can build the branch that you have synced to Gitlab; it is not a prerequisite for executing the `sync` script.
 * You are connected to the Red Hat VPN. This is a requirement for accessing the Gitlab repo.
 * You have set up ssh authentication for Gitlab and GitHub.
 * You have maintainer privileges on the Gitlab repository. Your privileges are listed in the *max role* column in https://gitlab.cee.redhat.com/groups/ccs-internal-documentation/-/group_members[Documentation - CCS Internal
