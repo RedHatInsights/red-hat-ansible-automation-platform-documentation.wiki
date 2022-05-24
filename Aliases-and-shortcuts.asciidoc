@@ -72,3 +72,23 @@ $ aap-search con-SM-standalone-contr-ext-database.adoc
 In the following command, `$1` refers to `assembly-planning-installation.adoc`:
 +
   $ aap-search assembly-planning-installation.adoc
+
+
+== Alias to list filenames and titles for every doc
+
+Add the following lines to your `~/.bashrc` or `~/.zshrc` file: 
+
+  alias aap-titles="grep -r '<title' --include 'docinfo.xml' "
+
+Once you have added this line, save and close the file, then run `source ~/.zshrc` or `source ~/.bashrc`.
+
+To use this alias, navigate to the top-level directory of your local repo and execute `aap-titles`.
+
+The following example output shows some of the titles in the AAP repo:
+
+  $ aap-titles
+  ./release-notes/docinfo.xml:<title>Red Hat Ansible Automation Platform Release Notes</title>
+  ./downstream/titles/upgrade/docinfo.xml:<title>Red Hat Ansible Automation Platform Upgrade and Migration Guide</title>
+  ./downstream/titles/hub/uploading-internal-collections/docinfo.xml:<title>Curating collections using namespaces in Automation Hub</title>
+  ./downstream/titles/hub/configuring-private-hub-rh-certified/docinfo.xml:<title>Managing Red Hat Certified and Ansible Galaxy collections in Automation Hub</title>
+
