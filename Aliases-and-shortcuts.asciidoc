@@ -1,8 +1,8 @@
 = Aliases and shortcuts
 
-* #git-log-alias[`git log` alias]
-* [Function to search where an assembly or module is used]
-* [Alias to list filenames and titles for every doc]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts#git-log-alias[`git log` alias]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts#git-log-alias[Function to search where an assembly or module is used]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts#git-log-alias[Alias to list filenames and titles for every doc]
 
 == `git log` alias
 
