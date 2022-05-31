@@ -1,5 +1,9 @@
 = Aliases and shortcuts
 
+* `git log` alias
+* Function to search where an assembly or module is used
+* Alias to list filenames and titles for every doc
+
 == `git log` alias
 
 When you are backporting commits or syncing release branches, you will check the `git log` frequently. 
