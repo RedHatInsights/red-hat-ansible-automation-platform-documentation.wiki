@@ -28,7 +28,7 @@ See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-docume
 
 ## Contacts
 
-For questions or comments about Red Hat Ansible Automation Platform Documentation documentation, please contact saas-docs@redhat.com
+For questions or comments about Red Hat Ansible Automation Platform Documentation documentation, please contact ccs-ansible-docs@redhat.com
 
 
 ## License
