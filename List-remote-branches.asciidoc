@@ -17,7 +17,7 @@ $ git remote show upstream
 ----
 $ git branch -r
 
-  origin/HEAD -> origin/master
+  origin/HEAD -> origin/main
   origin/add-assemblies
   origin/add-images
   origin/add-tower-source
@@ -27,7 +27,7 @@ $ git branch -r
   origin/editing-portfolios
   origin/getting-started
   origin/install-migrate
-  origin/master
+  origin/main
   origin/migration-title
   origin/new-attributes
   origin/new-onboarding
@@ -48,7 +48,7 @@ $ git branch -r
   upstream/editing-portfolios
   upstream/getting-started
   upstream/install-migrate
-  upstream/master
+  upstream/main
   upstream/migration-title
   upstream/new-attributes
   upstream/new-onboarding
@@ -65,7 +65,7 @@ $ git remote show upstream
 * remote upstream
   Fetch URL: git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git
   Push  URL: git@github.com:RedHatInsights/red-hat-ansible-automation-platform-documentation.git
-  HEAD branch: master
+  HEAD branch: main
   Remote branches:
     1.2                      tracked
     2.0                      tracked
@@ -79,7 +79,7 @@ $ git remote show upstream
     editing-portfolios       tracked
     getting-started          tracked
     install-migrate          tracked
-    master                   tracked
+    main                     tracked
     migration-title          tracked
     new-attributes           tracked
     new-onboarding           tracked
@@ -89,6 +89,6 @@ $ git remote show upstream
     update-approval-workflow tracked
     update-edit-portfolios   tracked
   Local ref configured for 'git push':
-    master pushes to master (up to date)
+    main pushes to main (up to date)
 ----
 
