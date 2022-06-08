@@ -10,10 +10,11 @@ Create directories in the repo:
 
 Create symlinks so that it's easy to include modules and assemblies in a book:
 
-- [ ] In `/assemblies/aap-on-azure`, create a symlink to the module directory (`/modules/aap-on-azure`)
-- [ ] In `/titles/aap-on-azure`, create a symlink to the assembly directory (`/assemblies/aap-on-azure`)
-- [ ] in `/titles/aap-on-azure`, create a symlink to the attributes directory (`/attributes`)
-- [ ] in `/titles/aap-on-azure`, create a symlink to the images directory (`~/<path_to_your_repo>/downstream/images`)
+- [ ] In `/assemblies/aap-on-azure`, create a symlink to the `modules` directory (`/modules/aap-on-azure`)
+- [ ] In `/titles/aap-on-azure`, create a symlink to the `assembly` directory (`/assemblies/aap-on-azure`)
+- [ ] in `/titles/aap-on-azure`, create a symlink to the `attributes` directory (`/attributes`)
+- [ ] in `/titles/aap-on-azure`, create a symlink to the `images` directory (`~/<path_to_your_repo>/downstream/images`)
+- [ ] in `/titles/aap-on-azure`, create a symlink to the `common` directory (`~/<path_to_your_repo>/common`)
 
 
 Add content:
@@ -22,7 +23,6 @@ Add content:
 - [ ] Create `titles/master.adoc`
 - [ ] Create `titles/docinfo.xml`
 - [ ] Create an assembly and a couple of modules. Use the `include` statement to include them in the guide.
-
 
 
 Example of adding a symlink:
@@ -36,9 +36,10 @@ $ ln -s ../../modules/aap-on-azure/aap-on-azure
 $ ln -s ../../assemblies/aap-on-azure ./aap-on-azure
 $ ln -s ../../attributes ./attributes
 $ ln -s ../../images ./images
+$ ln -s ../../../common ./common
 ```
 
-The title/aap-on-azure directory structure after these changes:
+The `title/aap-on-azure` directory structure after these changes:
 
 ```
 ➜  /titles/aap-on-azure/
@@ -51,6 +52,8 @@ $ tree -l .
 │   └── assembly-intro-to-aap-on-azure.adoc
 ├── attributes -> ../../attributes
 │   └── attributes.adoc
+├── common -> ../../../common
+│   └── making-open-source-more-inclusive.adoc
 ├── docinfo.xml
 └── master.adoc
 ├── images -> ../../images
@@ -60,6 +63,8 @@ $ tree -l .
 ```
 
 #### Example: Creating the Ansible on Azure guide
+
+Note that this guide was created before the `common` directory was added to the repo.
 
 * [PR#222](https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/pull/222) shows the new files and directories
 * [AAP-1668](https://issues.redhat.com/browse/AAP-1668) is the Jira issue for this work.
