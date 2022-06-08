@@ -16,6 +16,7 @@ Create symlinks so that it's easy to include modules and assemblies in a book. U
 - [ ] in `/titles/aap-on-azure`, create a symlink to the `common` directory (`~/<path_to_your_repo>/common`)
 
 The _AAP on Azure_ doc uses new directories for assemblies and modules. Add a symbolic link in the new assemblies directory to point to the modules directory.
+
 - [ ] In `/assemblies/aap-on-azure`, create a symlink to the `modules` directory (`/modules/aap-on-azure`)
 
 Add content:
