@@ -6,11 +6,11 @@ To submit an update:
 
    $ git fetch upstream
 
-. Check out a new branch from `upstream/master`. 
+. Check out a new branch from `upstream/main`. 
 
-  $ git checkout -b <new_branch> upstream/master
+  $ git checkout -b <new_branch> upstream/main
 +
-The `upstream/master` branch is the upstream parent branch of __new_branch__.
+The `upstream/main` branch is the upstream parent branch of __new_branch__.
 
 . Make your edits.
 
