@@ -1,13 +1,13 @@
 
 Scenario:
 
-You had intended to make changes to the `feature` branch, but inadvertently edited files in the `master` branch.
+You had intended to make changes to the `feature` branch, but inadvertently edited files in the `main` branch.
 You noticed the error before committing.
  
 `git status` displays uncommitted changes.  
 ----
-$ (master) git status
-On branch master
+$ (main) git status
+On branch main
 Changes not staged for commit:
   (use "git add <file>..." to update what will be committed)
   (use "git restore <file>..." to discard changes in working directory)
@@ -16,24 +16,24 @@ no changes added to commit (use "git add" and/or "git commit -a")
 ----
 
 
-Use `git stash` to record the changes you made and restore `master` to a clean state. 
+Use `git stash` to record the changes you made and restore `main` to a clean state. 
 ----
-$ (master) git stash 
-Saved working directory and index state WIP on master: 6dc91a0 Merge pull request #141 from cbudz/aap-396
+$ (main) git stash 
+Saved working directory and index state WIP on main: 6dc91a0 Merge pull request #141 from cbudz/aap-396
 
-$ (master) git status
-On branch master
+$ (main) git status
+On branch main
 nothing to commit, working tree clean
 
-$ (master)  git log --oneline -n 3
-6dc91a0 (HEAD -> master, upstream/master) Merge pull request #141 from cbudz/aap-396
+$ (main)  git log --oneline -n 3
+6dc91a0 (HEAD -> main, upstream/main) Merge pull request #141 from cbudz/aap-396
 ac43ac6 exchange quay for registry.io
 27c669c Merge pull request #139 from cbudz/repo-change
 ----
 
 Checkout the `feature` branch and extract the changed files with `git stash pop`.
 ----
-$ (master) git checkout feature
+$ (main) git checkout feature
 Switched to branch 'feature'
 
 $ (feature) git status
