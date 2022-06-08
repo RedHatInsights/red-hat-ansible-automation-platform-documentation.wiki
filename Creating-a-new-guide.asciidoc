@@ -65,7 +65,7 @@ $ tree -l .
 │   └── security-lab-environment.png
 ```
 
-#### Example of adding symlinks for the _High Availability_ docs:
+#### Example of adding symlinks for the _High Availability_ doc:
 
 The _High Availability_ doc uses assemblies and modules from the pre-existing `assemblies/hub` and `modules/automation-hub` directories. 
 This means that you do not need to add a symlink in the assemblies directory to point to the modules directory.
