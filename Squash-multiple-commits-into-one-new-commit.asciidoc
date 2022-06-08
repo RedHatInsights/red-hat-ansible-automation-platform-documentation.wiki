@@ -12,7 +12,7 @@ Use `git rebase -i` to squash several commits into one new commit.
   * The `-n <num_commits_to_view>` option displays the 20 most recent commits.
   * Use the `<root_branch>..` option to display only the commits you made since you created the branch:
 
-  $ git log [--oneline] master..
+  $ git log [--oneline] main..
 
 . Identify the commits you want to squash.
 
