@@ -21,7 +21,7 @@ To use this alias, specify the number of commits you would like to view:
 For example:
 
 * `$ gl 3` lists the 3 most recent commits in the current branch.            
-* `$ gl 3 master` lists the 3 most recent commits in your local `master` branch.
+* `$ gl 3 main` lists the 3 most recent commits in your local `main` branch.
 * `$ gl 3 upstream/2.1` lists the 3 most recent commits in the `2.1` branch of the `upstream` Github repo.
 
 == Function to search where an assembly or module is used
@@ -46,7 +46,7 @@ Run `source ~/.zshrc` or `source ~/.bashrc` after you save and quit the file.
 The following example calls the `aap-search` function to list the assemblies in the __Installation guide__ that include `con-SM-standalone-contr-ext-database.adoc`:
 
 -----
-➜  git:(master) ~~/titles/aap-installation-guide/~~
+➜  git:(main) ~~/titles/aap-installation-guide/~~
 $ aap-search con-SM-standalone-contr-ext-database.adoc
 ./platform/assembly-planning-installation.adoc
 -----
@@ -54,7 +54,7 @@ $ aap-search con-SM-standalone-contr-ext-database.adoc
 Running the same command from the `/titles` directory shows all the titles that include assemblies that include the module. There is some duplication here, as several titles include same assembly. The output is useful, however, as it shows which titles are affected.
 
 -----
-➜ git:(master) ~~/downstream/titles/~~
+➜ git:(main) ~~/downstream/titles/~~
 $ aap-search con-SM-standalone-contr-ext-database.adoc
 ./upgrade/platform/assembly-planning-installation.adoc
 ./aap-operator-installation/platform/assembly-planning-installation.adoc
