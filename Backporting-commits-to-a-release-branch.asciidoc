@@ -2,24 +2,24 @@
 
 ==== About backporting
 
-Backporting is when you apply a commit from `master` to a release branch, for example `2.1`.
+Backporting is when you apply a commit from `main` to a release branch, for example `2.1`.
 We use the `git cherry-pick` command to identify the commit and apply it to the release branch.
 
 ==== Brief overview of the backporting process
 
-. Identify the commit(s) in `master` that you need to apply to the release branch.
+. Identify the commit(s) in `main` that you need to apply to the release branch.
 . Checkout a new backport branch locally from the upstream release branch.
 . Cherry-pick the commit(s) onto the backport branch. If you need to cherry-pick more than one commit, start with the oldest commit.
 . Push the local backport branch to your fork.
 . Create a pull request to merge the backport branch on your fork into the upstream release branch.
 
-For a worked example of backporting a commit from `master` to the `2.0-ea` release branch, see https://docs.google.com/document/d/1xo4nsAEEf9wcYKRQDxAh9Fc71xissNky2b_3zvVWIaU/edit[this google doc].
+For a worked example of backporting a commit from `main` to the `2.0-ea` release branch, see https://docs.google.com/document/d/1xo4nsAEEf9wcYKRQDxAh9Fc71xissNky2b_3zvVWIaU/edit[this google doc].
 
 ==== Procedure
 
 . Identify the commit that you want to backport to the release branch. The code below shows the most recent commits in the `master` branch. If you wanted to backport PR#219, the commit to backport is `2c3ad06`.
 +
-  $ git log --oneline -n 2 upstream/master
+  $ git log --oneline -n 2 upstream/main
   2c3ad06 Platform - Fixes to platform upgrade docs (#219)
   d5ab21c Merge pull request #215 from TarikFD/aap-1492
 +
@@ -27,7 +27,7 @@ For a worked example of backporting a commit from `master` to the `2.0-ea` relea
 +
   git fetch upstream
 +
-. Sync your local `master` branch with the upstream repo. See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your repository up to date].
+. Sync your local `main` branch with the upstream repo. See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your repository up to date].
 . Create a new local backport branch from the upstream release branch. 
 +
   git checkout -b backport-2.1-<PR#> upstream/2.1 
@@ -46,7 +46,7 @@ If you need to add more than one commit to your backport branch, cherry-pick the
 +
 . Create a backport pull request on GitHub from `origin/<backport-branch-name>` on your fork to `upstream/release-branch`. 
 +
-Be careful here: GitHub defaults to setting `master` as the target branch in a new PR. 
+Be careful here: GitHub defaults to setting `main` as the target branch in a new PR. 
 +
 . **Check that you have selected the correct upstream release branch as the target branch for your backport PR.**
 .  Request a review. The reviewer can https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Fetching-a-pull-request-to-your-local-repo[checkout a copy of the backport PR locally] and build the docs to validate your changes.
