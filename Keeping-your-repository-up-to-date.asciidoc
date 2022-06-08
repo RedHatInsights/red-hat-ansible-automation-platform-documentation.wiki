@@ -20,12 +20,12 @@ When you are working with a team on a repository, it is important to keep your w
 
   git push origin <tracked-branch>
 
-The following example syncs your local `master` branch with the `upstream/master` branch:
+The following example syncs your local `main` branch with the `upstream/main` branch:
 
-  $ git checkout master
+  $ git checkout main
   $ git fetch upstream
-  $ git rebase upstream/master
-  $ git push origin master
+  $ git rebase upstream/main
+  $ git push origin main
 
 == Rebasing a topic branch with its upstream parent branch
 
@@ -40,7 +40,7 @@ As you work on your topic branch, it is important to incorporate new commits fro
 
 **Identify the parent branch**
 
-* If you created your topic branch by branching from `master`, rebase upstream changes to master with your topic branch.
+* If you created your topic branch by branching from `main`, rebase upstream changes to main with your topic branch.
 
 * If you created your topic branch by branching from a release branch, rebase changes to the upstream release branch with your topic branch.
 
@@ -62,14 +62,14 @@ As you work on your topic branch, it is important to incorporate new commits fro
 
   * If there are no conflicts, git reports the status of the topic branch after the successful rebase.
  
-    $ git rebase upstream/master
+    $ git rebase upstream/main
     First, rewinding head to replay your work on top of it...
     Applying: Update attribute values for operator components
 
   * If there are conflicts, the message from git includes `CONFLICT`.
     Refer to Resolving conflicts for details.
  
-    $ git rebase upstream/master
+    $ git rebase upstream/main
     First, rewinding head to replay your work on top of it...
     Applying: Update operator planning procedure
     CONFLICT (content): Merge conflict in downstream/modules/operator-planning.adoc
