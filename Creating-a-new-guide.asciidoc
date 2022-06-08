@@ -84,6 +84,7 @@ $ ln -s ../../../../common ./common
 #### Example PR: Creating the Ansible on Azure guide
 
 Note that this guide was created before the `common` directory was added to the repo.
+
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/pull/222[PR#222] creates the new files, symlinks, and directories
 * https://issues.redhat.com/browse/AAP-1668[AAP-1668] is the Jira issue for this work.
 
