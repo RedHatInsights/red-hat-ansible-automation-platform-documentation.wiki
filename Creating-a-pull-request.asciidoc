@@ -11,7 +11,7 @@ Alternatively, you can create a pull request from the link:https://github.com/Re
 * While you were working on your issue, new changes may have been merged into the upstream parent branch.  To incorporate these changes, rebase your local branch against its upstream parent branch. See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your repository up to date].
 
     $ git fetch upstream
-    $ git rebase upstream/master
+    $ git rebase upstream/main
 
 * Push your updated branch to your fork.
 * Build the document
