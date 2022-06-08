@@ -5,7 +5,7 @@ This checklist helps you remember the files, directories, and symbolic links you
 Create directories in the repo:
 
 - [ ] Create a directory for the main book:  `/titles/aap-on-azure`
-- [ ] Create a directory for the assemblies: /`assemblies/aap-on-azure`
+- [ ] Create a directory for the assemblies: `/assemblies/aap-on-azure`
 - [ ] Create a directory for the modules: `/modules-aap-on-azure`
 
 Create symlinks so that it's easy to include modules and assemblies in a book. Use tab autocompletion to get the right path for your symlinks.
@@ -69,6 +69,8 @@ $ tree -l .
 
 The _High Availability_ doc uses assemblies and modules from the pre-existing `assemblies/hub` and `modules/automation-hub` directories. 
 This means that you do not need to add a symlink in the assemblies directory to point to the modules directory.
+
+Note that the _High Availability_ title directory (`/titles/hub/high-availability/`) is at a deeper nested level than the _AAP on Azure_ title (`titles/aap-on-azure/`). The paths in the symlinks are therefore different. Use tab autocompletion to get the right path for your symlinks.
 
 ```
 # Navigate to the `/titles/hub/high-availability/` directory. 
