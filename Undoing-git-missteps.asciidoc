@@ -28,20 +28,20 @@ This command removes the changes from `wrong-branch`. To verify, execute `git st
 
 
 
-See Uncommitted changes in master for an example.
+See Uncommitted changes in main for an example.
 
-### You want to delete uncommitted changes in the `master` branch
+### You want to delete uncommitted changes in the `main` branch
 
 First, be absolutely sure that you don't want to save the changes.
 
-To discard the changes without saving them, and restore `master`, use `git reset --hard`. Run `git status` to confirm that the changes are deleted:
+To discard the changes without saving them, and restore `main`, use `git reset --hard`. Run `git status` to confirm that the changes are deleted:
 
 ----
-$ (master) git reset --hard HEAD
+$ (main) git reset --hard HEAD
 HEAD is now at 6dc91a0 Merge pull request #141 from cbudz/aap-396
 
-$ (master) git status
-On branch master
+$ (main) git status
+On branch main
 nothing to commit, working tree clean
 ----
 
