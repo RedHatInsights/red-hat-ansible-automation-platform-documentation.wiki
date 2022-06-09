@@ -1,1 +1,0 @@
-Use this guide as a resource for peer-reviewing on AAP Docs team.
