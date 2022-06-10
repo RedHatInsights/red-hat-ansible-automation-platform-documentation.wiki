@@ -6,7 +6,7 @@
 === https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Contributing-to-this-repository[Contributing to this repository]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Setting-up-your-repository[Before you begin: Setting up your repository]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Documentation-style[Documentation style]
-* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/AAP-Docs-Peer-Review-Guide[AAP Docs Peer-Review Guide]
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/AAP-Docs-Peer-Review-Checklist[AAP Docs Peer-Review Checklist]
 
 === Workflow
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Keeping-your-repository-up-to-date[Keeping your local repository up to date]
