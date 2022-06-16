@@ -1,4 +1,11 @@
-== Syncing a Gitlab release branch with Github
+== Automatic sync
+
+The AAP Gitlab repo automatically syncs with this GitHub repo. 
+
+The instructions below describe a manual sync that you can execute when the Jenkins server is down.
+
+
+== Manually syncing a Gitlab release branch with Github
 
 This article describes how to copy a release branch from the AAP docs GitHub repo to the AAP docs Gitlab repo.
 
