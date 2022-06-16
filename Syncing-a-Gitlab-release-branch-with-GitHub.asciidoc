@@ -1,6 +1,6 @@
 == Automatic sync
 
-The AAP Gitlab repo automatically syncs with this GitHub repo. 
+A Jenkins job syncs the AAP Gitlab repo with this GitHub repo. The sync job runs every hour.
 
 The instructions below describe a manual sync that you can execute when the Jenkins server is down.
 
