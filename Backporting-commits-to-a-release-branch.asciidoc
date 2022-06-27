@@ -35,6 +35,9 @@ For a worked example of backporting a commit from `main` to the `2.0-ea` release
 When naming the branch, it's useful to include the release branch name and the PR number that you want to backport. For instance, if you were backporting the commit for PR#219 to the `2.1` branch, you could call the branch `backport-2.1-209`. This is not mandatory, but it's useful if you are backporting multiple PRs to multiple release branches.
 . Checkout the new local backport branch. Cherry-pick the commit that you identified in step 1 to the backport branch.
 +
+  $ git checkout <backport-branch>
+  $ git cherry-pick <commit>
++
   $ git checkout backport-2.1-209
   $ git cherry-pick 2c3ad06
 +
