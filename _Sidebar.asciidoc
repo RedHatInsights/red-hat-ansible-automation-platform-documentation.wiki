@@ -22,7 +22,6 @@
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Syncing-a-Gitlab-release-branch-with-GitHub[Syncing a Gitlab release branch with Github]
 
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Accessing-Controller-and-Private-Automation-Hub-instances[Accessing Controller and Private Automation Hub instances]
-* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Spinning-up-Controller-instances[Spinning up controller instances]
 
 === Git resources
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Aliases-and-shortcuts[Aliases and shortcuts]
