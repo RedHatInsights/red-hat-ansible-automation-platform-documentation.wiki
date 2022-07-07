@@ -25,6 +25,8 @@ See https://github.com/RedHatInsights/red-hat-ansible-automation-platform-docume
 * https://docs.ansible.com/automation.html[Controller documentation splash page] on docs.ansible.com
 * https://github.com/ansible/product-docs[Controller documentation repository] on GitHub
 
+* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Spinning-up-Controller-instances[Spinning up controller instances]
+
 
 ## Contacts
 
