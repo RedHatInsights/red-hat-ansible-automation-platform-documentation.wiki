@@ -1,0 +1,2 @@
+To create a new controller instance, refer to the instructions in the following Google doc:
+https://docs.google.com/document/d/1VxMYtY1iIg3gYlZ8Ve26slJ2D0THQto2abTxRSD9s6Y/edit?usp=sharing[Spinning up controller instances]
