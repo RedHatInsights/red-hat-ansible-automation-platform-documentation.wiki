@@ -27,7 +27,5 @@
 
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/AAP-Docs-Peer-Review-Guide[AAP Docs Peer-Review Guide]
 
-* https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Spinning-up-Controller-instances[Spinning up controller instances]
-
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Git-glossary[Git glossary]
 * https://github.com/RedHatInsights/red-hat-ansible-automation-platform-documentation/wiki/Wiki-index[Wiki pages index](this page)
