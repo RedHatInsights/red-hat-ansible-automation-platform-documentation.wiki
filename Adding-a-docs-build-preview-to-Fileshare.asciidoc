@@ -82,12 +82,20 @@ You do not have to create a new directory every time you want to copy files to F
   $ scp -r build/ ariordan@file.emea.redhat.com:public_html/aap-on-azure-220308
 +
 Enter your Kerberos password.
-. To view the built docs on Fileshare, open the following URL in a browser:
-+
+. To view the built docs on Fileshare, open one of the following URLs in a browser. Two URLs are listed here, because the destination directory in the Fileshare server can be inconsistent. Sometimes, the`scp` command copies the contents of `/build` to Fileshare. Other times, the full `/build` directory is copied to fileshare.
+`+
   http://<fileshare_server>/~<username>/<preview_directory>/tmp/en-US/html-single/
+  http://<fileshare_server>/~<username>/<preview_directory>/build/tmp/en-US/html-single/
 +
   http://file.emea.redhat.com/~ariordan/aap-on-azure-220308/tmp/en-US/html-single/
+  http://file.emea.redhat.com/~ariordan/aap-on-azure-220308/build/tmp/en-US/html-single/
 +
+If you can't locate your build on Fileshare, open your Fileshare home directory in a browser and click the directory names to navigate to the build.
++
+  http://<fileshare_server>/~<username>/<preview_directory>
++
+  http://file.emea.redhat.com/~ariordan/aap-on-azure-220308
+
 
 
 #### Copying master.html to Fileshare
