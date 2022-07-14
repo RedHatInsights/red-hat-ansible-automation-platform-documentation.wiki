@@ -3,7 +3,7 @@
 ==== About backporting
 
 Backporting is when you apply a commit from `main` to a release branch, for example `2.1`.
-We use the `git cherry-pick` command to identify the commit and apply it to the release branch.
+We use the `git cherry-pick` command to apply the commit to the release branch.
 
 ==== Brief overview of the backporting process
 
