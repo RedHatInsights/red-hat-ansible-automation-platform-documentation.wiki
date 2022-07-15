@@ -100,7 +100,7 @@ Following the previous example, this command pushes the changes made to your loc
  git push ariordan HEAD:AAP-123
 
 Your colleague's PR automatically updates to show the commit that you added to the branch on their fork.
-If your colleague needs to make further changes to their PR, they need to fetch the changes that you pushed to their fork.
+If your colleague needs to make further changes to their PR, they need to fetch the changes that you pushed to their fork to their local branch.
 
 ### Fetch changes from a branch in your fork to your local repo 
 
