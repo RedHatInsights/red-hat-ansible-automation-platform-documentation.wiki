@@ -24,7 +24,7 @@ Add content:
 - [ ] Add new Ansible on Azure aliases to `/attributes/attributes.adoc`
 - [ ] Create `titles/aap-on-azure/master.adoc`
 - [ ] Create `titles/aap-on-azure/docinfo.xml`
-- [ ] Create an assembly and a couple of modules. Use the `include` statement to include them in the guide.
+- [ ] Create an assembly and a couple of modules. You can use https://github.com/redhat-documentation/newdoc[newdoc] to generate pre-populated module and assembly files formatted with AsciiDoc. Use the `include` statement to include them in the guide.
 
 
 #### Example of adding symlinks for the _AAP on Azure_ doc:
