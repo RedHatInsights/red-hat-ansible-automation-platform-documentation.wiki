@@ -38,7 +38,7 @@ $ ln -s ../../images ./images
 $ ln -s ../../../common ./common
 
 # Navigate to assemblies/aap-on-azure. Create a symlink to the modules directory for AAP on Azure:
-$ ln -s ../../modules/aap-on-azure/aap-on-azure
+$ ln -s ../../modules/aap-on-azure ./aap-on-azure
 
 ```
 
