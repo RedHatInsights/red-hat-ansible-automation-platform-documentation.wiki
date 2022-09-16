@@ -13,7 +13,7 @@ Create symlinks so that it's easy to include modules and assemblies in a book. U
 - [ ] In `/titles/aap-on-azure`, create a symlink to the `assembly` directory (`/assemblies/aap-on-azure`)
 - [ ] in `/titles/aap-on-azure`, create a symlink to the `attributes` directory (`/attributes`)
 - [ ] in `/titles/aap-on-azure`, create a symlink to the `images` directory (`~/<path_to_your_repo>/downstream/images`)
-- [ ] in `/titles/aap-on-azure`, create a symlink to the `common` directory (`~/<path_to_your_repo>/common`)
+- [ ] in `/titles/aap-on-azure`, create a symlink to the `aap-common` directory (`~/<path_to_your_repo>/aap-common`)
 
 The _AAP on Azure_ doc uses new directories for assemblies and modules. Add a symbolic link in the new assemblies directory to point to the modules directory.
 
@@ -35,7 +35,7 @@ Add content:
 $ ln -s ../../assemblies/aap-on-azure ./aap-on-azure
 $ ln -s ../../attributes ./attributes
 $ ln -s ../../images ./images
-$ ln -s ../../../common ./common
+$ ln -s ../../../aap-common ./aap-common
 
 # Navigate to assemblies/aap-on-azure. Create a symlink to the modules directory for AAP on Azure:
 $ ln -s ../../modules/aap-on-azure ./aap-on-azure
@@ -55,7 +55,7 @@ $ tree -l .
 │   └── assembly-intro-to-aap-on-azure.adoc
 ├── attributes -> ../../attributes
 │   └── attributes.adoc
-├── common -> ../../../common
+├── aap-common -> ../../../aap-common
 │   └── making-open-source-more-inclusive.adoc
 ├── docinfo.xml
 └── master.adoc
@@ -78,7 +78,7 @@ Note that the _High Availability_ title directory (`/titles/hub/high-availabilit
 $ ln -s ../../../assemblies/hub ./hub
 $ ln -s ../../../attributes ./attributes
 $ ln -s ../../../images ./images
-$ ln -s ../../../../common ./common
+$ ln -s ../../../../aap-common ./aap-common
 ```
 
 #### Example PR: Creating the Ansible on Azure guide
