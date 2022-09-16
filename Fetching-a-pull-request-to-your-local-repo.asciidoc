@@ -35,11 +35,11 @@ The function is called `aap-co`. The argument for the function is the PR number.
 
 To fetch a copy of a PR locally, run the following command:
 
-  aap-co <#PR>
+  aap-co pr-<#PR>
 
 The following example fetches PR #219 and creates a branch called `pr-219`. Note that it does not checkout the new branch.
 
- $ aap-co 219
+ $ aap-co pr-219
 
 
 ## Create a branch that tracks the PR author's fork
