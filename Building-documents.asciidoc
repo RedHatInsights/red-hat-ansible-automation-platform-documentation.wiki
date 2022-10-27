@@ -1,6 +1,7 @@
 # Building documents
 
-You must have `asciidoctor` installed. See the link:https://docs.asciidoctor.org/asciidoctor/latest/install/[Install and update] page in the Asciidoctor documentation for information on installing Asciibinder.
+Use the `asciidoctor` application to build the docs.
+For installation information, refer to the link:https://docs.asciidoctor.org/asciidoctor/latest/install/[Install and update] page in the Asciidoctor documentation.
 
 . Navigate to the `downstream/title/<guide-name>` directory for the guide that you want to build. It contains a file called `master.adoc`.
 . Use the following command to build the guide:
