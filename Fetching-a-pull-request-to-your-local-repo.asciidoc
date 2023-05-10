@@ -66,9 +66,11 @@ This example adds the `_ariordan-redhat_` fork as a remote called `_ariordan_` i
   git remote add donna git@github.com:dcdacosta/red-hat-ansible-automation-platform-documentation.git
   git remote add ian git@github.com:ianf77/red-hat-ansible-automation-platform-documentation.git
   git remote add jameria git@github.com:jself-sudoku/red-hat-ansible-automation-platform-documentation.git
-  git remote add kevin git@github.com:TarikFD/red-hat-ansible-automation-platform-documentation.git
   git remote add lydie git@github.com:lmalivert/red-hat-ansible-automation-platform-documentation.git
-  git remote add robert git@github.com:/red-hat-ansible-automation-platform-documentation.git
+  git remote add robert git@github.com:rogrange/red-hat-ansible-automation-platform-documentation.git
+  git remote add ed git@github.com:EMcWhinn/red-hat-ansible-automation-platform-documentation.git
+  git remote add lizzi git@github.com:emurtoug/red-hat-ansible-automation-platform-documentation.git
+  git remote add hala git@github.com:hherbly/red-hat-ansible-automation-platform-documentation.git
 
 
 ### Checkout a branch from a remote repository
