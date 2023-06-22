@@ -28,18 +28,18 @@ It is useful to create a shortcut for this command:
 
 . In your `.zshrc` or `.bashrc` file, add the following line to create a function called `aap-co`:
 +
-  aap-co() { git fetch upstream pull/$1/head:pr-$1 ; }
+  gh-co() { git fetch upstream pull/$1/head:pr-$1 ; }
 +
-The function is called `aap-co`. The argument for the function is the PR number.
+The function is called `gh-co`. The argument for the function is the PR number.
 . Save the file and execute `source ~/.zshrc` or `source ~/.bashrc`. 
 
 To fetch a copy of a PR locally, run the following command:
 
-  aap-co pr-<#PR>
+  gh-co pr-<#PR>
 
 The following example fetches PR #219 and creates a branch called `pr-219`. Note that it does not checkout the new branch.
 
- $ aap-co pr-219
+ $ gh-co pr-219
 
 
 ## Create a branch that tracks the PR author's fork
